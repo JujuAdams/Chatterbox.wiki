@@ -11,3 +11,11 @@
 *Concepts*
 
 [Source Files](Source-Files)
+
+-----
+
+*API*
+
+[Configuration](Functions-(Setup)#__chatterbox_config)
+
+[Function Index](Function-Index)
