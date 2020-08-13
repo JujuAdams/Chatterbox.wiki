@@ -13,7 +13,7 @@
 
 ### `chatterbox_get_content_count(chatterbox)`
 
-*Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterbox)
+*Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterboxes)
 
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
@@ -38,7 +38,7 @@
 
 ### `chatterbox_get_option_count(chatterbox)`
 
-*Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterbox)
+*Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterboxes)
 
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
