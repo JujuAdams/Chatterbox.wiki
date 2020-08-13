@@ -1,6 +1,6 @@
 If you'd like to report a bug or suggest a feature, please use the repo's [Issues page](https://github.com/JujuAdams/chatterbox/issues). Chatterbox is constantly being maintained and upgraded; bugs are usually addressed within a few days of being reported.
 
-Scribble is supported for all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to bugs load files as buffers in GameMaker's JavaScript runner.
+Scribble is supported for all GameMaker export modules, including consoles, with the exception that **HTML5 is not supported** due to bugs when loading files into buffers in GameMaker's JavaScript runner.
 
 -----
 
