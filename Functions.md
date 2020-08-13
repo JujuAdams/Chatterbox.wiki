@@ -13,3 +13,167 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 &nbsp;
 
 &nbsp;
+
+### `chatterbox_load()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_add_function()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_add_findreplace()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_create()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `is_chatterbox()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_goto()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_select()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_continue()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_get_content()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_get_content_count()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_get_option()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_get_option_count()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_is_waiting()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_is_stopped()`
+
+*Returns:* N/A (`undefined`)
+
+|Argument|Name|Purpose|
+|--------|----|-------|
+|None    |    |       |
