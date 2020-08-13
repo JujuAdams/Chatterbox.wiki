@@ -4,4 +4,4 @@
 
 [Features](Features)
 
-[Functions](Functions)
+[Function Index](Function-Index)
