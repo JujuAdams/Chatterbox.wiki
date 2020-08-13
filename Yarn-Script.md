@@ -47,7 +47,7 @@ Chatterbox adds the ability to target nodes in other files:
 
     [[A link to a node in another file.|TheOtherFile.json:DestinationNode]]
 
-The name of the file (with that file's extension!) comes first, followed by a colon (":"), followed by the name of the node.
+The name of the file (with that file's extension!) comes first, followed by a colon (`:`), followed by the name of the node.
 This syntax also works for redirects too:
 
     [[TheOtherFile.json:DestinationNode]]
@@ -110,8 +110,8 @@ Chatterbox has the following native actions:
     <<stop>>
     <<wait>>
 
-Custom actions can be added to Chatterbox by using the chatterbox_add_function() script. Custom actions should be added before
-calling chatterbox_create().
+Custom actions can be added to Chatterbox by using the [`chatterbox_add_function()`](Functions-(Setup)#chatterbox_add_functionname-function) script. Custom actions should be added before
+calling [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext).
 
     GML:    chatterbox_load("example.json");
             chatterbox_add_function("playMusic", play_background_music);
