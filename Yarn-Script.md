@@ -43,6 +43,8 @@ If a node link with no label is provided Yarn will automatically navigate to the
 
     [[DestinationNode]]
 
+-----
+
 Chatterbox adds the ability to target nodes in other files:
 
     [[A link to a node in another file.|TheOtherFile.json:DestinationNode]]
