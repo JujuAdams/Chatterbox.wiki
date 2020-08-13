@@ -120,8 +120,8 @@ calling [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilena
             <<playMusic>>
             The music will have started now.
 
-By adding the custom action "playMusic" and binding it to the script play_background_music(), Chatterbox will now call this script
-whenever <<playMusic>> is processed by Chatterbox.
+By adding the custom action `playMusic` and binding it to the script `play_background_music()`, Chatterbox will now call this script
+whenever `<<playMusic>>` is processed by Chatterbox.
 
 Custom actions can also have parameters. These parameters can be any Chatterbox value - a real number, a string, or a variable.
 Parameters should separated by spaces. Parameters are passed into a script as an array of values in argument0.
@@ -133,9 +133,9 @@ Parameters should separated by spaces. Parameters are passed into a script as an
             <<gotoRoom "rChapel" $entrance>>
             <<stop>>
 
-Chatterbox will execute the script go_to_room() whenever <<gotoRoom>> is processed. In this case, go_to_room() will receive an array
-of two values from Chatterbox. The first (index 0) element of the array will be "rChapel" and the second (index 1) element will
-hold whatever value is in the "$entrance" variable.
+Chatterbox will execute the script `go_to_room()` whenever `<<gotoRoom>>` is processed. In this case, `go_to_room()` will receive an array
+of two values from Chatterbox. The first (index 0) element of the array will be `"rChapel"` and the second (index 1) element will
+hold whatever value is in the `$entrance` variable.
 
 &nbsp;
 
@@ -153,22 +153,23 @@ Variables in Chatterbox can have their scope controlled by using prefixes:
     <<set internal.organelle to 7>>     This will set the internal Chatterbox variable "organelle" to the value 7.
 
 Internal Chatterbox variables are, in reality, key:value pairs stored in a global ds_map. You can access this ds_map via
-the CHATTERBOX_VARIABLES_MAP macro, found in __chatterbox_config().
+the `CHATTERBOX_VARIABLES_MAP` macro, found in [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config).
 
 The Yarn specification states that all variables must begin with a $-sign. Whilst Chatterbox expands upon Yarn variables, it does still fully
-support $-prefixed variables. The scope of $-prefixed variables is determined by CHATTERBOX_NAKED_VARIABLE_SCOPE, found in __chatterbox_config().
+support $-prefixed variables. The scope of $-prefixed variables is determined by `CHATTERBOX_DOLLAR_VARIABLE_SCOPE`, found in [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config).
 By default, a variable that starts with a $-sign is scoped to be an internal Chatterbox variable.
 
     <<set $yarnful to "okey dokey">>     This (by default) sets the internal Chatterbox variable "yarnful" to the value "okey dokey"
 
-If a variable has no prefix then its scope is determined by CHATTERBOX_NAKED_VARIABLE_SCOPE, found in __chatterbox_config().
+If a variable has no prefix then its scope is determined by `CHATTERBOX_NAKED_VARIABLE_SCOPE`, again found in [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config).
 By default, a variable with no prefix is scoped to be an internal Chatterbox variable.
 
     <<set noPrefixForMe to "oh ok">>    This (by default) sets the internal Chatterbox variable "noPrefixForMe" to the value "oh ok"
 
 &nbsp;
 
-If/Else Statements:
+**If/Else Statements:**
+
 Yarn supports standard if/else/elseif statements.
 
     <<if "hi" == "hi">>
@@ -184,7 +185,8 @@ Yarn supports standard if/else/elseif statements.
 
 &nbsp;
 
-Expressions:
+**Expressions:**
+
 There are four different types of variable in Yarn: strings, floating-point numbers, booleans, and null.
 
 Yarn will automatically convert between types. For example:
@@ -199,18 +201,17 @@ Yarn will automatically convert between types. For example:
 
 &nbsp;
 
-Functions:
-By default, Chatterbox includes a visited() function, used to check whether a node has been entered.
+**Functions:**
+
+By default, Chatterbox includes a `visited()` function, used to check whether a node has been entered.
 
     <<if visited("GoToCity")>>
         We have gone to the city before!
     <<endif>>
 
-Other custom functions can be added to Chatterbox using the chatterbox_add_function() script.
-Much like custom actions, custom functions can have parameters. Custom functions should be defined
-before calling chatterbox_create().
+Other custom functions can be added to Chatterbox using the [`chatterbox_add_function()`](Functions-(Setup)#chatterbox_add_functionname-function) script. Much like custom actions, custom functions can have parameters. Custom functions should be defined before calling [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext).
 
-Parameters should be separated by spaces and are passed into a script as an array of values in argument0.
+Parameters should be separated by spaces and are passed into a script as an array of values in `argument0`.
 Custom functions can return values, but they should be reals or strings.
 
     GML:    chatterbox_load("example.json");
@@ -223,8 +224,7 @@ Custom functions can return values, but they should be reals or strings.
                 No, not yet!
             <<endif>>
 
-This example shows how the script am_i_dead() is called by Chatterbox in an if statement. The value
-returned from am_i_dead() determines which text is displayed.
+This example shows how the script `am_i_dead()` is called by Chatterbox in an if statement. The value returned from `am_i_dead()` determines which text is displayed.
 
 &nbsp;
 
