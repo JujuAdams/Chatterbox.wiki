@@ -14,4 +14,4 @@ Chatterbox is designed to be easy to implement and easy to make games with. [Yar
 
 ### Familiarity
 
-Yarn is node-based and looks similar to [Twine](https://twinery.org/) in many ways, but avoids the trappings of that tool. There's no debating what version to use or what particular standard is best like with Twine - Yarn has a single standard. The [visual editor](https://yarnspinnertool.github.io/YarnEditor/) should feel comfortable for anyone who's worked in narrative design before.
+Yarn is node-based and looks similar to [Twine](https://twinery.org/) in many ways, but avoids the trappings of that tool. There's no [debating what version to use](https://www.reddit.com/r/twinegames/comments/eic3na/which_version_should_i_start_with/) or what particular standard is best like with Twine - Yarn has a single standard. The [visual editor](https://yarnspinnertool.github.io/YarnEditor/) should feel comfortable for anyone who's worked in narrative design before.
