@@ -9,7 +9,7 @@ To initialise a chatterbox, call [`chatterbox_goto()`](Functions-(Flow)#chatterb
 
 *Chatterbox packages are distributed with [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) switched on by default. Please read the documentation on [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config) for more information.*
 
-Chatterbox provides three functions to find out what state a chatterbox is in, and they corresponds to the list above:
+Chatterbox provides three functions to find out what state a chatterbox is in, and they correspond to the list above:
 1. If [`chatterbox_is_waiting()`](Functions-(Chatterboxes)#chatterbox_is_waitingchatterbox) is `true` then the chatterbox is waiting
 2. If [`chatterbox_is_stopped()`](Functions-(Chatterboxes)#chatterbox_is_stoppedchatterbox) is `true` then the chatterbox has stopped
 3. If [`chatterbox_get_option_count()`](Functions-(Getters)#chatterbox_get_option_countchatterbox) is greater than 0 then the chatterbox has at least one [option](Yarn-Script#option-syntax) (or [shortcut](Yarn-Script#menu-syntax)) that must be chosen to proceed
