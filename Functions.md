@@ -2,9 +2,9 @@
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 This script holds a number of macros that customise the behaviour of Chatterbox. `__chatterbox_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Chatterbox to work.
 
@@ -18,9 +18,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -30,9 +30,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -42,9 +42,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -54,9 +54,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -66,9 +66,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -78,9 +78,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -90,9 +90,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -102,9 +102,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -114,9 +114,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -126,9 +126,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -138,9 +138,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -150,9 +150,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -162,9 +162,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
 
 &nbsp;
 
@@ -174,6 +174,6 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Argument|Name|Purpose|
-|--------|----|-------|
-|None    |    |       |
+|Name|Datatype|Purpose|
+|----|--------|-------|
+|None|        |       |
