@@ -18,9 +18,9 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Name      |Datatype|Purpose|
-|----------|--------|-------|
-|`filename`|string  |       |
+|Name      |Datatype|Purpose                                                 |
+|----------|--------|--------------------------------------------------------|
+|`filename`|string  |Name of the file to add as a [source file](Source-Files)|
 
 &nbsp;
 
@@ -28,11 +28,38 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 ### `chatterbox_add_function()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, whether the function was added successfully
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name      |Datatype       |Purpose                            |
+|----------|---------------|-----------------------------------|
+|`name`    |string         |Function name to use in Yarn script|
+|`function`|function/method|GML function to call               |
+
+Adds a custom function that can be called by Yarn expressions.
+
+Custom functions can return values, but they should be **numbers** or **strings**.
+
+GML:
+```
+chatterbox_load("example.json");
+chatterbox_add_function("AmIDead", am_i_dead);
+```
+
+Yarn:
+```
+Am I dead?
+<<if AmIDead("player")>>
+	Yup. Definitely dead.
+<<else>>
+	No, not yet!
+<<endif>>
+```
+
+This example shows how the script `am_i_dead()` is called by Chatterbox in an if statement. The value returned from `am_i_dead()` determines which text is displayed.
+
+Parameters for custom functions executed by Yarn script should be separated by spaces. The parameters are passed into the given function as an array of values as `argument0`.
+
+Custom functions can be added at any point but should be added before loading in any source files.
 
 &nbsp;
 
@@ -42,9 +69,12 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name       |Datatype|Purpose                                                |
+|-----------|--------|-------------------------------------------------------|
+|`oldString`|string  |String to search for in a [source file](Source-Files)  |
+|`newString`|string  |String that replaces all instances of the search string|
+
+Findreplace operations can be defined at any point but should be added before loading in any source files.
 
 &nbsp;
 
@@ -52,11 +82,12 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 ### `chatterbox_create()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* A new [chatterbox](Chatterbox)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name             |Datatype|Purpose                                                                                                                         |
+|-----------------|--------|--------------------------------------------------------------------------------------------------------------------------------|
+|`[filename]`     |string  |[Source file](Source-Files) to target. If not specified, the first [source file](Source-Files) added will be used               |
+|`[singletonText]`|boolean |Whether content is revealed one line at a time (see below). If not specified, [`CHATTERBOX_DEFAULT_SINGLETON`](Functions#__chatterbox_config) is used instead|
 
 &nbsp;
 
