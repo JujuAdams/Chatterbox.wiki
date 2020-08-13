@@ -2,10 +2,10 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name        |Datatype                |Purpose                               |
-|------------|------------------------|--------------------------------------|
-|`chatterbox`|[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
-|`nodeTitle` |string                  |Yarn node to jump to                  |
+|Name        |Datatype                  |Purpose                                 |
+|------------|--------------------------|----------------------------------------|
+|`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`nodeTitle` |string                    |Yarn node to jump to                    |
 
 &nbsp;
 
@@ -15,10 +15,10 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name         |Datatype                |Purpose                                                                                      |
-|-------------|------------------------|---------------------------------------------------------------------------------------------|
-|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target                                                       |
-|`optionIndex`|integer                 |Option to select, as detailed by [`chatterbox_get_option()`](Functions#chatterbox_get_option)|
+|Name         |Datatype                  |Purpose                                                                                      |
+|-------------|--------------------------|---------------------------------------------------------------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target                                                     |
+|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](Functions#chatterbox_get_option)|
 
 &nbsp;
 
