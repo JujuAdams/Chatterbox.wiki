@@ -1,6 +1,4 @@
-*This is a slightly edited copy of the YarnSpinner Quick Refence Guide (fetched on 2019/04/18):
-https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Yarn-Syntax.md
-(YarnSpinner is a Unity implementation of Yarn.)*
+*This is a slightly edited copy of the [YarnSpinner Quick Refence Guide](https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Yarn-Syntax.md) (fetched on 2019/04/18).*
 
 &nbsp;
 
