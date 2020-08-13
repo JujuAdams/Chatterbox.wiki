@@ -12,7 +12,7 @@ Yarn is node-based, with each node containing dialogue and options as you'd expe
 
 ### Tiny API
 
-There's only 14 functions in Chatterbox, and 2 of those are for advanced use anyway! It's really easy to get up and running with Chatterbox simply because of its slimline design. 
+There's only [14 functions](https://github.com/JujuAdams/Chatterbox/wiki/Function-Index) in Chatterbox, and 2 of those are for advanced use anyway! It's really easy to get up and running with Chatterbox simply because of its slimline design. 
 
 &nbsp;
 
