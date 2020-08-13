@@ -26,7 +26,7 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
-### `chatterbox_add_function()`
+### `chatterbox_add_function(name, function)`
 
 *Returns:* Boolean, whether the function was added successfully
 
@@ -65,7 +65,7 @@ Custom functions can be added at any point but should be added before loading in
 
 &nbsp;
 
-### `chatterbox_add_findreplace()`
+### `chatterbox_add_findreplace(oldString, newString)`
 
 *Returns:* N/A (`undefined`)
 
@@ -80,7 +80,7 @@ Findreplace operations can be defined at any point but should be added before lo
 
 &nbsp;
 
-### `chatterbox_create()`
+### `chatterbox_create([filename], [singletonText])`
 
 *Returns:* A new [chatterbox](Chatterbox)
 
@@ -93,49 +93,53 @@ Findreplace operations can be defined at any point but should be added before lo
 
 &nbsp;
 
-### `is_chatterbox()`
+### `is_chatterbox(value)`
+
+*Returns:* Boolean, whether the given value is a [chatterbox](Chatterbox)
+
+|Name   |Datatype|Purpose           |
+|-------|--------|------------------|
+|`value`|any     |The value to check|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_goto(chatterbox, nodeTitle)`
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name        |Datatype                |Purpose                               |
+|------------|------------------------|--------------------------------------|
+|`chatterbox`|[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|`nodeTitle` |string                  |Yarn node to jump to                  |
 
 &nbsp;
 
 &nbsp;
 
-### `chatterbox_goto()`
+### `chatterbox_select(chatterbox, optionIndex)`
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name         |Datatype                |Purpose                                                                                      |
+|-------------|------------------------|---------------------------------------------------------------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target                                                       |
+|`optionIndex`|integer                 |Option to select, as detailed by [`chatterbox_get_option()`](Functions#chatterbox_get_option)|
 
 &nbsp;
 
 &nbsp;
 
-### `chatterbox_select()`
+### `chatterbox_continue(chatterbox)`
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name        |Datatype                |Purpose                               |
+|------------|------------------------|--------------------------------------|
+|`chatterbox`|[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
 
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_continue()`
-
-*Returns:* N/A (`undefined`)
-
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait>>` command or singleton behaviour.
 
 &nbsp;
 
