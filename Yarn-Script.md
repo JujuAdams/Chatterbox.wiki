@@ -54,7 +54,7 @@ This syntax also works for redirects too:
 
     [[TheOtherFile.json:DestinationNode]]
 
-**Please note** that this feature is not officially supported by Yarn and is an addition unique to Chatterbox.
+**Please note** that referencing nodes in other [source files](Source-Files) is not officially supported by Yarn and this feature is an addition unique to Chatterbox.
 
 &nbsp;
 
