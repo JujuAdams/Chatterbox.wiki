@@ -4,6 +4,8 @@
 
 [Features](Features)
 
+[Chatterboxes](Chatterboxes)
+
 -----
 
 *Concepts*
