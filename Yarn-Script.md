@@ -90,9 +90,11 @@ links. If a condition is attached to a shortcut option, the option will only app
 ### Option Syntax
 Multiple labeled node links on consecutive lines will be parsed as a menu. Example:
 
+```
 [[Option 1|Node1]]
 [[Option the Second|Node2]]
 [[Third Option, in a different file|TheOtherFile.json:DestinationNode]]
+```
 
 &nbsp;
 
