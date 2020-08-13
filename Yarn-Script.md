@@ -9,8 +9,6 @@ adding more control to variable handling. This enables convenient direct access 
 Please see the "Variables & Conditionals" section for more information. Chatterbox additionally allows redirects and options to
 point to nodes found in other source files.
 
-&nbsp;
-
 This document is intended to act as a comprehensive and concise reference for Yarn syntax and structure, for use by programmers
 and content creators. It assumes a working knowledge of modern programming/scripting languages. For a more thorough explanation
 of Yarn usage, see the [General Usage Guide](https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/General-Usage.md).
