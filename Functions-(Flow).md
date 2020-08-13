@@ -38,7 +38,7 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_is_waiting()`
+### `chatterbox_is_waiting(chatterbox)`
 
 *Returns:* Boolean, whether the given [chatterbox](Chatterbox) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
 
@@ -50,7 +50,7 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_is_stopped()`
+### `chatterbox_is_stopped(chatterbox)`
 
 *Returns:* Boolean, whether a [chatterbox](Chatterbox) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
 
