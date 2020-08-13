@@ -18,7 +18,7 @@
 |Name         |Datatype                  |Purpose                                                                                      |
 |-------------|--------------------------|---------------------------------------------------------------------------------------------|
 |`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target                                                     |
-|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](Functions#chatterbox_get_option)|
+|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](Functions-(Getters)#chatterbox_get_option_count)|
 
 &nbsp;
 
