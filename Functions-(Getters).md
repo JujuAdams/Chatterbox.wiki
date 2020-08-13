@@ -11,7 +11,7 @@
 
 &nbsp;
 
-### `chatterbox_get_content_count()`
+### `chatterbox_get_content_count(chatterbox)`
 
 *Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterbox)
 
@@ -36,7 +36,7 @@
 
 &nbsp;
 
-### `chatterbox_get_option_count()`
+### `chatterbox_get_option_count(chatterbox)`
 
 *Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterbox)
 
