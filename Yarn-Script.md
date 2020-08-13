@@ -229,29 +229,28 @@ returned from am_i_dead() determines which text is displayed.
 
 Here's a list of supported operators (in no particular order) that are supported in expressions:
 
-|  WORD  |  SYMBOL  | USE                                                              |
-|--------|----------|------------------------------------------------------------------|
-|   not  |    !     | Logical negation                                                 |
-|        |    +     | Real addition, or string concatenation                           |
-|        |    -     | Real substraction, or negative                                   |
-|        |    *     | Real multiplication                                              |
-|        |    /     | Real division                                                    |
-|Assignment|       |                                                           |
-|  to    |    =     | Assignment                                                       |
-|        |   +=     | Add or concatenate, then assign                                  |
-|        |   -=     | Subtract, then assign                                            |
-|        |   *=     | Multiply, then assign                                            |
-|        |   /=     | Divide, then assign                                              |
-|Comparison|       |                                                           |
-|  and   |   &&     | Logical AND                                                      |
-|        |    &     | Logical AND. Included for compatibility with other Yarn documents|
-|  le    |    <     | Less than                                                        |
-|  gt    |    >     | Greater than                                                     |
-|  or    |   ||     | Logical OR                                                       |
-|        |    |     | Logical OR. Included for compatibility with other Yarn documents |
-|        |    `     | Logical OR. Included for compatibility with other Yarn documents |
-|  leq   |   <=     | Less-than-or-equal-to                                            |
-|  geq   |   >=     | Greater-than-or-equal-to                                         |
-|  eq    |   ==     | Equal to                                                         |
-|  is    |   ==     | Equal to                                                         |
-|  neq   |   !=     | Not equal to                                                     |
+|Word        |Symbol|Use                                                               |
+|------------|------|------------------------------------------------------------------|
+|`not`       |`!`   |Logical negation                                                  |
+|            |`+`   |Real addition, or string concatenation                            |
+|            |`-`   |Real substraction, or negative                                    |
+|            |`*`   |Real multiplication                                               |
+|            |`/`   |Real division                                                     |
+|*Assignment*|      |                                                                  |
+|`to`        |`=`   | Assignment                                                       |
+|            |`+=`  | Add or concatenate, then assign                                  |
+|            |`-=`  | Subtract, then assign                                            |
+|            |`*=`  | Multiply, then assign                                            |
+|            |`/=`  | Divide, then assign                                              |
+|*Comparison*|      |                                                                  |
+|`and`       |`&&`  | Logical AND                                                      |
+|            |`&`   | Logical AND. Included for compatibility with other Yarn documents|
+|`le`        |`<`   | Less than                                                        |
+|`gt`        |`>`   | Greater than                                                     |
+|`or`        |`||`  | Logical OR                                                       |
+|            |`|`   | Logical OR. Included for compatibility with other Yarn documents |
+|`leq`       |`<=`  | Less-than-or-equal-to                                            |
+|`geq`       |`>=`  | Greater-than-or-equal-to                                         |
+|`eq`        |`==`  | Equal to                                                         |
+|`is`        |`==`  | Equal to                                                         |
+|`neq`       |`!=`  | Not equal to                                                     |
