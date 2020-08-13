@@ -33,3 +33,27 @@
 |`chatterbox`|[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
 
 Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait>>` command or singleton behaviour.
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_is_waiting()`
+
+*Returns:* Boolean, whether the given [chatterbox](Chatterbox) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
+
+|Name         |Datatype                |Purpose                               |
+|-------------|------------------------|--------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_is_stopped()`
+
+*Returns:* Boolean, whether a [chatterbox](Chatterbox) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
+
+|Name         |Datatype                |Purpose                               |
+|-------------|------------------------|--------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
