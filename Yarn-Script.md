@@ -1,23 +1,24 @@
-This is a slightly edited copy of the YarnSpinner Quick Refence Guide (fetched on 2019/04/18):
-    https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Yarn-Syntax.md
-(YarnSpinner is a Unity implementation of Yarn.)
+*This is a slightly edited copy of the YarnSpinner Quick Refence Guide (fetched on 2019/04/18):
+https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/Yarn-Syntax.md
+(YarnSpinner is a Unity implementation of Yarn.)*
 
-Chatterbox is a full implementation of the Yarn scripting language. However, Chatterbox does slightly extend its functionality,
+&nbsp;
+
+Chatterbox is an implementation of the Yarn scripting language. However, Chatterbox does slightly extend its functionality,
 adding more control to variable handling. This enables convenient direct access of GML variables from inside the dialogue script.
 Please see the "Variables & Conditionals" section for more information. Chatterbox additionally allows redirects and options to
 point to nodes found in other source files.
 
-
-
-
+&nbsp;
 
 This document is intended to act as a comprehensive and concise reference for Yarn syntax and structure, for use by programmers
 and content creators. It assumes a working knowledge of modern programming/scripting languages. For a more thorough explanation
 of Yarn usage, see the General Usage Guide:
     https://github.com/thesecretlab/YarnSpinner/blob/master/Documentation/YarnSpinner-Dialogue/General-Usage.md
 
+&nbsp;
 
--- Nodes --
+### Nodes
 Nodes act as containers for Yarn script, and must have unique titles. The script in the body of a node is processed line by line.
 A node's header contains its metadata - by default, Yarn only uses the title field, but can be extended to use arbitrary fields.
 
@@ -34,9 +35,9 @@ A script file can contain multiple nodes. In this case, nodes are delineated usi
 Additionally, Yarn can check if a node has been visited by calling visited("NodeName") in an if statement
 (i.e. <<if visited("NodeName") == true>>).
 
+&nbsp;
 
-
--- Links Between Nodes --
+### Links Between Nodes
 Nodes link to other nodes through options. An option is composed of a label (optional) and a node name separated by a vertical
 bar (|), like so:
 
@@ -55,9 +56,9 @@ This syntax also works for redirects too:
 
     [[TheOtherFile.json:DestinationNode]]
 
+&nbsp;
 
-
--- Menu Syntax --
+### Menu Syntax
 Shortcut options allow for small branches in Yarn scripts without requiring extra nodes. Shortcut option sets allow for an arbitrary
 number of sub-branches, but it's recommended that users stick to as few as possible for the sake of script readability.
 
@@ -87,18 +88,18 @@ links. If a condition is attached to a shortcut option, the option will only app
         Bob: Okay.
     Bob: Thanks for coming!
 
+&nbsp;
 
-
--- Option Syntax --
+### Option Syntax
 Multiple labeled node links on consecutive lines will be parsed as a menu. Example:
 
 [[Option 1|Node1]]
 [[Option the Second|Node2]]
 [[Third Option, in a different file|TheOtherFile.json:DestinationNode]]
 
+&nbsp;
 
-
--- Actions --
+### Actions
 Chatterbox has the following native actions:
 
     <<if "expression">>
@@ -138,7 +139,7 @@ hold whatever value is in the "$entrance" variable.
 
 
 
--- Variables, Conditionals & Functions --
+### Variables, Conditionals & Functions
 
 Declaring and Setting Variables:
 This statement serves to set a variable's value. No declarative statement is required; setting a variable's value brings it into existence.
@@ -165,7 +166,7 @@ By default, a variable with no prefix is scoped to be an internal Chatterbox var
 
     <<set noPrefixForMe to "oh ok">>    This (by default) sets the internal Chatterbox variable "noPrefixForMe" to the value "oh ok"
 
-
+&nbsp;
 
 If/Else Statements:
 Yarn supports standard if/else/elseif statements.
@@ -181,7 +182,7 @@ Yarn supports standard if/else/elseif statements.
         No success. :(
     <<endif>>
 
-
+&nbsp;
 
 Expressions:
 There are four different types of variable in Yarn: strings, floating-point numbers, booleans, and null.
@@ -196,7 +197,7 @@ Yarn will automatically convert between types. For example:
         Strings get joined together with other values!
     <<endif>>
 
-
+&nbsp;
 
 Functions:
 By default, Chatterbox includes a visited() function, used to check whether a node has been entered.
@@ -225,7 +226,7 @@ Custom functions can return values, but they should be reals or strings.
 This example shows how the script am_i_dead() is called by Chatterbox in an if statement. The value
 returned from am_i_dead() determines which text is displayed.
 
-
+&nbsp;
 
 Here's a list of supported operators (in no particular order) that are supported in expressions:
 
