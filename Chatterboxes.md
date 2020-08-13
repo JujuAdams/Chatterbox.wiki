@@ -6,7 +6,12 @@ Chatterboxes keep a copy of the content (text/dialogue) and options that should 
 
 When you call one of the above functions (called [Flow functions](Functions-(Flow))), the chatterbox runs your Yarn script a bit like a simple computer programme. The programme will continue running until one of three things happens:
 1. The chatterbox has hit a `<<wait>>` command, or the chatterbox is in [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and a line of dialogue has been processed
-2. The player needs to select an option
-3. The Yarn script has hit a `<<stop>>` command or there's no more dialogue to show
+2. The Yarn script has hit a `<<stop>>` command or there's no more dialogue to show
+3. The player needs to select an option
+
+Chatterbox provides a couple functions to find out what state a chatterbox is in, and this corresponds to the list above:
+1. If [`chatterbox_is_waiting()`](Functions-(Flow)#chatterbox_is_waitingchatterbox) is `true` then the chatterbox is waiting
+2. If [`chatterbox_is_stopped()`](Functions-(Flow)#chatterbox_is_stoppedchatterbox) is `true` then the chatterbox has stopped
+3. If [`chatterbox_get_option_count()`](Functions-(Getters)#chatterbox_get_option_countchatterbox) is greater than 0 then the chatterbox has at least one option that needs to be chosen
 
 *Chatterbox packages are distributed with [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) switched on by default. Please read the documentation on [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config) for more information.*
