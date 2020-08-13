@@ -22,5 +22,5 @@
 - [`chatterbox_goto(chatterbox, nodeTitle)`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle)
 - [`chatterbox_select(chatterbox, optionIndex)`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex)
 - [`chatterbox_continue(chatterbox)`](Functions-(Flow)#chatterbox_continuechatterbox)
-- [`chatterbox_is_waiting(chatterbox)`](Functions-(Flow)#chatterbox_is_waiting)
-- [`chatterbox_is_stopped(chatterbox)`](Functions-(Flow)#chatterbox_is_stopped)
+- [`chatterbox_is_waiting(chatterbox)`](Functions-(Flow)#chatterbox_is_waitingchatterbox)
+- [`chatterbox_is_stopped(chatterbox)`](Functions-(Flow)#chatterbox_is_stoppedchatterbox)
