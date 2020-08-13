@@ -2,10 +2,10 @@
 
 *Returns:* String, content with the given index
 
-|Name          |Datatype                |Purpose                               |
-|--------------|------------------------|--------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
-|`contentIndex`|integer                 |Content item to return                |
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`contentIndex`|integer                   |Content item to return                  |
 
 &nbsp;
 
@@ -15,9 +15,9 @@
 
 *Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterbox)
 
-|Name          |Datatype                |Purpose                               |
-|--------------|------------------------|--------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 
 &nbsp;
 
@@ -27,10 +27,10 @@
 
 *Returns:* String, option with the given index
 
-|Name         |Datatype                |Purpose                               |
-|-------------|------------------------|--------------------------------------|
-|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
-|`optionIndex`|integer                 |Option item to return                 |
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`optionIndex`|integer                   |Option item to return                   |
 
 &nbsp;
 
@@ -40,6 +40,6 @@
 
 *Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterbox)
 
-|Name          |Datatype                |Purpose                               |
-|--------------|------------------------|--------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
