@@ -14,13 +14,13 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
-### `chatterbox_load()`
+### `chatterbox_load(filename)`
 
 *Returns:* N/A (`undefined`)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name      |Datatype|Purpose|
+|----------|--------|-------|
+|`filename`|string  |       |
 
 &nbsp;
 
