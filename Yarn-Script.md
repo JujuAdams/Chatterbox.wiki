@@ -16,8 +16,7 @@ of Yarn usage, see the [General Usage Guide](https://github.com/thesecretlab/Yar
 &nbsp;
 
 ### Nodes
-Nodes act as containers for Yarn script, and must have unique titles within each [source file](Source-Files). The script in the body of a node is processed line by line.
-A node's header contains its metadata - by default, Yarn only uses the title field, but can be extended to use arbitrary fields.
+Nodes act as containers for Yarn script, and must have unique titles within each [source file](Source-Files). The script in the body of a node is processed line by line. A node's header contains its metadata - by default, Yarn only uses the title field, but can be extended to use arbitrary fields.
 
     title: ExampleNodeName
     tags: foo, bar
@@ -28,9 +27,9 @@ A node's header contains its metadata - by default, Yarn only uses the title fie
     
     ===
 
-A script file can contain multiple nodes. In this case, nodes are delineated using three equals (=) characters.
-Additionally, Yarn can check if a node has been visited by calling visited("NodeName") in an if statement
-(i.e. <<if visited("NodeName") == true>>).
+A script file can contain multiple nodes. In this case, nodes are delineated using three equals (`===`) characters.
+Additionally, Yarn can check if a node has been visited by calling `visited("NodeName")` in an if statement
+(i.e. `<<if visited("NodeName") == true>>`).
 
 &nbsp;
 
