@@ -4,7 +4,7 @@
 
 &nbsp;
 
-**Input** is implementation of the Yarn narrative design language for GameMaker Studio 2.3.0. This wiki will help you understand [Input's API](Functions) and allow you to get the most out of Yarn and Chatterbox itself.
+**Input** is implementation of the Yarn narrative design language for GameMaker Studio 2.3.0. This wiki will help you understand [Chatterbox's API](Functions) and allow you to get the most out of Yarn and Chatterbox itself.
 
 &nbsp;
 
