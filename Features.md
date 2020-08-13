@@ -30,4 +30,4 @@ Chatterbox is designed to be easy to implement and easy to make games with. [Yar
 
 ### Community
 
-Yarn has a thriving community of narrative designers.
+Yarn has a thriving community of narrative designers. The maintainers of Yarn run a [Slack group](http://lab.to/narrativegamedev), and [YarnSpinner](https://github.com/YarnSpinnerTool/) and [YarnEditor](https://github.com/YarnSpinnerTool/YarnEditor/) are constantly being updated. Chatterbox has a lively community too, based around our [Discord server](https://discord.gg/8krYCqr).
