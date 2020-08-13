@@ -16,7 +16,7 @@ of Yarn usage, see the [General Usage Guide](https://github.com/thesecretlab/Yar
 &nbsp;
 
 ### Nodes
-Nodes act as containers for Yarn script, and must have unique titles. The script in the body of a node is processed line by line.
+Nodes act as containers for Yarn script, and must have unique titles within each [source file](Source-Files). The script in the body of a node is processed line by line.
 A node's header contains its metadata - by default, Yarn only uses the title field, but can be extended to use arbitrary fields.
 
     title: ExampleNodeName
