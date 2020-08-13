@@ -1,6 +1,6 @@
 ### `chatterbox_create([filename], [singletonText])`
 
-*Returns:* A new [chatterbox](Chatterbox)
+*Returns:* A new [chatterbox](Chatterboxes)
 
 |Name             |Datatype|Purpose                                                                                                                         |
 |-----------------|--------|--------------------------------------------------------------------------------------------------------------------------------|
@@ -13,7 +13,7 @@
 
 ### `is_chatterbox(value)`
 
-*Returns:* Boolean, whether the given value is a [chatterbox](Chatterbox)
+*Returns:* Boolean, whether the given value is a [chatterbox](Chatterboxes)
 
 |Name   |Datatype|Purpose           |
 |-------|--------|------------------|
