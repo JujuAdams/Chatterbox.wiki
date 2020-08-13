@@ -1,4 +1,4 @@
-Chatterbox is a GameMaker implementation of the [Yarn narrative scripting language](https://yarnspinner.dev/). It inherits all the flexibility of the core language.
+Chatterbox is a GameMaker implementation of the [Yarn narrative scripting language](https://yarnspinner.dev/).
 
 &nbsp;
 
