@@ -136,7 +136,7 @@ Chatterbox will execute the script go_to_room() whenever <<gotoRoom>> is process
 of two values from Chatterbox. The first (index 0) element of the array will be "rChapel" and the second (index 1) element will
 hold whatever value is in the "$entrance" variable.
 
-
+&nbsp;
 
 ### Variables, Conditionals & Functions
 
