@@ -10,8 +10,8 @@ To initialise a chatterbox, call [`chatterbox_goto()`](Functions-(Flow)#chatterb
 *Chatterbox packages are distributed with [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) switched on by default. Please read the documentation on [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config) for more information.*
 
 Chatterbox provides a couple functions to find out what state a chatterbox is in, and this corresponds to the list above:
-1. If [`chatterbox_is_waiting()`](Functions-(Flow)#chatterbox_is_waitingchatterbox) is `true` then the chatterbox is waiting
-2. If [`chatterbox_is_stopped()`](Functions-(Flow)#chatterbox_is_stoppedchatterbox) is `true` then the chatterbox has stopped
+1. If [`chatterbox_is_waiting()`](Functions-(Chatterboxes)#chatterbox_is_waitingchatterbox) is `true` then the chatterbox is waiting
+2. If [`chatterbox_is_stopped()`](Functions-(Chatterboxes)#chatterbox_is_stoppedchatterbox) is `true` then the chatterbox has stopped
 3. If [`chatterbox_get_option_count()`](Functions-(Getters)#chatterbox_get_option_countchatterbox) is greater than 0 then the chatterbox has at least one [option](Yarn-Script#option-syntax) (or [shortcut](Yarn-Script#menu-syntax)) that needs to be chosen.
 
 To advance the text and update a chatterbox's content and options, there are two functions available: [`chatterbox_continue()`](Functions-(Flow)#chatterbox_continuechatterbox) should be called when a chatterbox is waiting ([`chatterbox_is_waiting()`](Functions-(Flow)#chatterbox_is_waitingchatterbox) is `true`). To select an option, [`chatterbox_select()`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex) should be used.
