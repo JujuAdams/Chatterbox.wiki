@@ -4,7 +4,7 @@ Chatterboxes are created with the [`chatterbox_create()`](Functions-(Chatterboxe
 
 Chatterboxes keep a copy of the content (text/dialogue) and options that should be shown to the player. These can be retrieved using the [Getter functions](Functions-(Getters)). A chatterbox will update its content and options whenever [`chatterbox_goto()`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle), [`chatterbox_select()`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex), or [`chatterbox_continue()`](Functions-(Flow)#chatterbox_continuechatterbox) are called. These are called [Flow functions](Functions-(Flow)).
 
-Exactly how the content and options are displayed, and how the player interacts with options, is entirely up to you. Chatterbox makes no assumptions about your text display system.
+Exactly how the content and options are displayed, and how the player interacts with options, is entirely up to you. Chatterbox makes no assumptions about your text display system. Regardless of how you present content and options to the player, you should use the [Getter functions](Functions-(Getters)) to read the data from a chatterbox.
 
 To initialise a chatterbox, call [`chatterbox_goto()`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle) targetting the desired node. When you call [`chatterbox_goto()`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle), or in fact any of the above [Flow functions](Functions-(Flow)), the chatterbox runs your Yarn script a bit like a simple computer programme. The programme will continue running until one of three things happens:
 
