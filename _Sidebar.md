@@ -4,11 +4,11 @@
 
 [Features](Features)
 
-[Function Index](Function-Index)
-
 -----
 
 *Concepts*
+
+[Yarn Script](Yarn-Script)
 
 [Source Files](Source-Files)
 
