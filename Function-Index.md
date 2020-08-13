@@ -4,3 +4,23 @@
 - [`chatterbox_load(filename)`](Functions-(Setup)#chatterbox_loadfilename)
 - [`chatterbox_add_function(name, function)`](Functions-(Setup)#chatterbox_add_functionname-function)
 - [`chatterbox_add_findreplace(oldString, newString)`](Functions-(Setup)#chatterbox_add_findreplaceoldstring-newstring)
+
+### [Chatterboxes](Functions-(Chatterboxes))
+
+- [`chatterbox_create([filename], [singletonText])`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext)
+- [`is_chatterbox(value)`](Functions-(Chatterboxes)#is_chatterboxvalue)
+
+### [Getters](Functions-(Getters))
+
+- [`chatterbox_get_content(chatterbox, contentIndex)`](Functions-(Getters)#chatterbox_get_contentchatterbox-contentindex)
+- [`chatterbox_get_content_count(chatterbox)`](Functions-(Getters)#chatterbox_get_content_count)
+- [`chatterbox_get_option(chatterbox, optionIndex)`](Functions-(Getters)#chatterbox_get_optionchatterbox-optionindex)
+- [`chatterbox_get_option_count(chatterbox)`](Functions-(Getters)#chatterbox_get_option_count)
+
+### [Flow](Functions-(Flow))
+
+- [`chatterbox_goto(chatterbox, nodeTitle)`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle)
+- [`chatterbox_select(chatterbox, optionIndex)`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex)
+- [`chatterbox_continue(chatterbox)`](Functions-(Flow)#chatterbox_continuechatterbox)
+- [`chatterbox_is_waiting()`](Functions-(Flow)#chatterbox_is_waiting)
+- [`chatterbox_is_stopped()`](Functions-(Flow)#chatterbox_is_stopped)
