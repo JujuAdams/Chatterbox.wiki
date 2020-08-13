@@ -4,7 +4,9 @@ Chatterbox is a GameMaker implementation of the [Yarn narrative scripting langua
 
 ### Powerful
 
-Yarn is node-based, with each node containing dialogue and options as you'd expect. But the real power to bring life to your stories is found in Yarn's [in-line commands](https://github.com/JujuAdams/Chatterbox/wiki/Yarn-Script#actions). These can be used at any point to execute GML functions from specific points in your text, triggering cutscenes or animating faces or playing sound effects. *For a full explanation of Yarn's syntax, please read the [Yarn script](Yarn-Script) page.*
+Yarn is node-based, with each node containing dialogue and options as you'd expect. But the real power to bring life to your stories is found in Yarn's [in-line commands](https://github.com/JujuAdams/Chatterbox/wiki/Yarn-Script#actions). These can be used at any point to execute GML functions from specific points in your text, triggering cutscenes or animating faces or playing sound effects.
+
+*For a full explanation of Yarn's syntax, please read the [Yarn script](Yarn-Script) page.*
 
 &nbsp;
 
