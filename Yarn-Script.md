@@ -28,14 +28,14 @@ Nodes act as containers for Yarn script, and must have unique titles within each
     ===
 
 A script file can contain multiple nodes. In this case, nodes are delineated using three equals (`===`) characters.
-Additionally, Yarn can check if a node has been visited by calling `visited("NodeName")` in an if statement
+Additionally, Yarn can check if a node has been visited by calling `visited("NodeName")` in an if-statement
 (i.e. `<<if visited("NodeName") == true>>`).
 
 &nbsp;
 
 ### Links Between Nodes
 Nodes link to other nodes through options. An option is composed of a label (optional) and a node name separated by a vertical
-bar (|), like so:
+bar (`|`), like so:
 
     [[This is a link to a node.|DestinationNode]]
 
@@ -51,6 +51,8 @@ The name of the file (with that file's extension!) comes first, followed by a co
 This syntax also works for redirects too:
 
     [[TheOtherFile.json:DestinationNode]]
+
+**Please note** that this feature is not officially supported by Yarn and is an addition unique to Chatterbox.
 
 &nbsp;
 
