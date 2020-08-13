@@ -9,6 +9,8 @@
 
 - [`chatterbox_create([filename], [singletonText])`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext)
 - [`is_chatterbox(value)`](Functions-(Chatterboxes)#is_chatterboxvalue)
+- [`chatterbox_is_waiting(chatterbox)`](Functions-(Chatterboxes)#chatterbox_is_waitingchatterbox)
+- [`chatterbox_is_stopped(chatterbox)`](Functions-(Chatterboxes)#chatterbox_is_stoppedchatterbox)
 
 ### [Getters](Functions-(Getters))
 
@@ -22,5 +24,3 @@
 - [`chatterbox_goto(chatterbox, nodeTitle)`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle)
 - [`chatterbox_select(chatterbox, optionIndex)`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex)
 - [`chatterbox_continue(chatterbox)`](Functions-(Flow)#chatterbox_continuechatterbox)
-- [`chatterbox_is_waiting(chatterbox)`](Functions-(Flow)#chatterbox_is_waitingchatterbox)
-- [`chatterbox_is_stopped(chatterbox)`](Functions-(Flow)#chatterbox_is_stoppedchatterbox)
