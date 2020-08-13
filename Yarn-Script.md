@@ -6,7 +6,7 @@
 
 Chatterbox is an implementation of the Yarn scripting language. However, Chatterbox does slightly extend its functionality,
 adding more control to variable handling. This enables convenient direct access of GML variables from inside the dialogue script.
-Please see the "Variables & Conditionals" section for more information. Chatterbox additionally allows redirects and options to
+Please see the [Variables & Conditionals & Functions](Yarn-Script#variables-conditionals--functions) section for more information. Chatterbox additionally allows redirects and options to
 point to nodes found in other source files.
 
 This document is intended to act as a comprehensive and concise reference for Yarn syntax and structure, for use by programmers
