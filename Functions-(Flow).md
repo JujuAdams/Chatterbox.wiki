@@ -18,7 +18,7 @@
 |Name         |Datatype                  |Purpose                                                                                      |
 |-------------|--------------------------|---------------------------------------------------------------------------------------------|
 |`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target                                                     |
-|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](Functions-(Getters)#chatterbox_get_option_count)|
+|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](https://github.com/JujuAdams/Chatterbox/wiki/Functions-(Getters)#chatterbox_get_optionchatterbox-optionindex)|
 
 &nbsp;
 
@@ -28,9 +28,9 @@
 
 *Returns:* N/A (`undefined`)
 
-|Name        |Datatype                |Purpose                               |
-|------------|------------------------|--------------------------------------|
-|`chatterbox`|[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|Name        |Datatype                  |Purpose                                 |
+|------------|--------------------------|----------------------------------------|
+|`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 
 Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait>>` command or singleton behaviour.
 
@@ -40,11 +40,11 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_is_waiting(chatterbox)`
 
-*Returns:* Boolean, whether the given [chatterbox](Chatterbox) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
+*Returns:* Boolean, whether the given [chatterbox](Chatterboxes) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
 
-|Name         |Datatype                |Purpose                               |
-|-------------|------------------------|--------------------------------------|
-|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 
 &nbsp;
 
@@ -52,8 +52,8 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_is_stopped(chatterbox)`
 
-*Returns:* Boolean, whether a [chatterbox](Chatterbox) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
+*Returns:* Boolean, whether a [chatterbox](Chatterboxes) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
 
-|Name         |Datatype                |Purpose                               |
-|-------------|------------------------|--------------------------------------|
-|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
