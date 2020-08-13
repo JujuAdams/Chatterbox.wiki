@@ -4,8 +4,6 @@
 
 [Features](Features)
 
-[Chatterboxes](Chatterboxes)
-
 -----
 
 *Concepts*
@@ -13,6 +11,8 @@
 [Yarn Script](Yarn-Script)
 
 [Source Files](Source-Files)
+
+[Chatterboxes](Chatterboxes)
 
 -----
 
