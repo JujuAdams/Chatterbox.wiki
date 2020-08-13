@@ -236,13 +236,13 @@ Here's a list of supported operators (in no particular order) that are supported
 |        |    -     | Real substraction, or negative                                   |
 |        |    *     | Real multiplication                                              |
 |        |    /     | Real division                                                    |
-|   Assignment      |                                                                  |
+|Assignment|       |                                                           |
 |  to    |    =     | Assignment                                                       |
 |        |   +=     | Add or concatenate, then assign                                  |
 |        |   -=     | Subtract, then assign                                            |
 |        |   *=     | Multiply, then assign                                            |
 |        |   /=     | Divide, then assign                                              |
-|   Comparison      |                                                                  |
+|Comparison|       |                                                           |
 |  and   |   &&     | Logical AND                                                      |
 |        |    &     | Logical AND. Included for compatibility with other Yarn documents|
 |  le    |    <     | Less than                                                        |
