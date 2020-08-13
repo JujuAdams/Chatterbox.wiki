@@ -145,13 +145,14 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_get_content()`
+### `chatterbox_get_content(chatterbox, contentIndex)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* String, content with the given index
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name          |Datatype                |Purpose                               |
+|--------------|------------------------|--------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|`contentIndex`|integer                 |Content item to return                |
 
 &nbsp;
 
@@ -159,23 +160,24 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_get_content_count()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterbox)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
-
-&nbsp;
+|Name          |Datatype                |Purpose                               |
+|--------------|------------------------|--------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
 
 &nbsp;
 
-### `chatterbox_get_option()`
+&nbsp;
 
-*Returns:* N/A (`undefined`)
+### `chatterbox_get_option(chatterbox, optionIndex)`
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+*Returns:* String, option with the given index
+
+|Name         |Datatype                |Purpose                               |
+|-------------|------------------------|--------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
+|`optionIndex`|integer                 |Option item to return                 |
 
 &nbsp;
 
@@ -183,11 +185,11 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_get_option_count()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterbox)
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name          |Datatype                |Purpose                               |
+|--------------|------------------------|--------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
 
 &nbsp;
 
@@ -195,11 +197,11 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_is_waiting()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, whether the given [chatterbox](Chatterbox) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name         |Datatype                |Purpose                               |
+|-------------|------------------------|--------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
 
 &nbsp;
 
@@ -207,8 +209,8 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 ### `chatterbox_is_stopped()`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, whether a [chatterbox](Chatterbox) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
 
-|Name|Datatype|Purpose|
-|----|--------|-------|
-|None|        |       |
+|Name         |Datatype                |Purpose                               |
+|-------------|------------------------|--------------------------------------|
+|`chatterbox` |[chatterbox](Chatterbox)|The [chatterbox](Chatterbox) to target|
