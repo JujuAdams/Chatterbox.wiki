@@ -5,7 +5,7 @@ Chatterboxes are created with the [`chatterbox_create()`](Functions-(Chatterboxe
 Chatterboxes keep a copy of the content (text/dialogue) and options that should be shown to the player. These can be retrieved using the [Getter functions](Functions-(Getters)). A chatterbox will update its content and options whenever [`chatterbox_goto()`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle), [`chatterbox_select()`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex), or [`chatterbox_continue()`](Functions-(Flow)#chatterbox_continuechatterbox) are called. Exactly how the content and options are displayed, and how the player interacts with options, is entirely up to you! Chatterbox makes no assumptions about your text display system.
 
 When you call one of the above functions (called [Flow functions](Functions-(Flow))), the chatterbox runs your Yarn script a bit like a simple computer programme. The programme will continue running until one of three things happens:
-1. The chatterbox has hit a `<<wait>>` command or the chatterbox is in [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and a line of dialogue has been processed
+1. The chatterbox has hit a `<<wait>>` command, or the chatterbox is in [singleton mode](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext) and a line of dialogue has been processed
 2. The player needs to select an option
 3. The Yarn script has hit a `<<stop>>` command or there's no more dialogue to show
 
