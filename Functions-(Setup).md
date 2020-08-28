@@ -35,6 +35,10 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 |`filename`|string  |Name to use to reference the buffer|
 |`buffer`  |[buffer](https://docs2.yoyogames.com/source/_build/1_overview/3_additional_information/using_buffers.html)|Buffer to use as a [source file](Source-Files)|
 
+Loads a buffer as a source file, emulating the [`chatterbox_load()`](Functions-(Setup)#chatterbox_loadfilename). The buffer should contain a single string that is formatted as either a .yarn file or a Yarn JSON. See the [Source Files](Source-Files) pages for more information.
+
+If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files)) will be invalidated and will need to be restarted.
+
 &nbsp;
 
 &nbsp;
