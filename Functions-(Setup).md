@@ -53,6 +53,8 @@ If you use this function to reload a file (i.e. load a buffer using the same fil
 |----------|--------|--------------------------|
 |`filename`|string  |Name of the file to unload|
 
+All in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that are using the given filename will be invalidated.
+
 &nbsp;
 
 &nbsp;
