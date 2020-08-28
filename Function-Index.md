@@ -2,6 +2,9 @@
 
 - [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config)
 - [`chatterbox_load(filename)`](Functions-(Setup)#chatterbox_loadfilename)
+- [`chatterbox_load_from_buffer(filename, buffer)`](Functions-(Setup)#chatterbox_load_from_bufferfilename-buffer)
+- [`chatterbox_unload(filename)`](Functions-(Setup)#chatterbox_unloadfilename)
+- [`chatterbox_is_loaded(filename)`](Functions-(Setup)#chatterbox_is_loadedfilename)
 - [`chatterbox_add_function(name, function)`](Functions-(Setup)#chatterbox_add_functionname-function)
 - [`chatterbox_add_findreplace(oldString, newString)`](Functions-(Setup)#chatterbox_add_findreplaceoldstring-newstring)
 
