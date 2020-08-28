@@ -27,3 +27,4 @@
 - [`chatterbox_goto(chatterbox, nodeTitle)`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle)
 - [`chatterbox_select(chatterbox, optionIndex)`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex)
 - [`chatterbox_continue(chatterbox)`](Functions-(Flow)#chatterbox_continuechatterbox)
+- [`chatterbox_fast_forward(chatterbox)`](Functions-(Flow)#chatterbox_fast_forwardchatterbox)
