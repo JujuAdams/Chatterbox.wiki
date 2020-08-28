@@ -37,3 +37,17 @@ This function selects an option, either defined by a Yarn shortcut (`->`) or a Y
 |`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 
 Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait>>` command or singleton behaviour.
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_fast_forward(chatterbox)`
+
+*Returns:* N/A (`undefined`)
+
+|Name        |Datatype                  |Purpose                                 |
+|------------|--------------------------|----------------------------------------|
+|`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+Essentially a super-charged version of [`chatterbox_continue()`](https://github.com/JujuAdams/Chatterbox/wiki/Functions-(Flow)#chatterbox_continuechatterbox). Advances dialogue in a chatterbox all the way until the next occasion where the player is prompted to make a decision i.e. where options are being displayed and [`chatterbox_select()`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex) would be used.
