@@ -26,6 +26,43 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
+### `chatterbox_load_from_buffer(filename, buffer)`
+
+*Returns:* N/A (`undefined`)
+
+|Name      |Datatype|Purpose                            |
+|----------|--------|-----------------------------------|
+|`filename`|string  |Name to use to reference the buffer|
+|`buffer`  |[buffer](https://docs2.yoyogames.com/source/_build/1_overview/3_additional_information/using_buffers.html)|Buffer to use as a [source file](Source-Files)|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_unload(filename)`
+
+*Returns:* N/A (`undefined`)
+
+|Name      |Datatype|Purpose                   |
+|----------|--------|--------------------------|
+|`filename`|string  |Name of the file to unload|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_is_loaded(filename)`
+
+*Returns:* Boolean, if the given file has been loaded as a [source file](Source-Files)
+
+|Name      |Datatype|Purpose                  |
+|----------|--------|-------------------------|
+|`filename`|string  |Name of the file to check|
+
+&nbsp;
+
+&nbsp;
+
 ### `chatterbox_add_function(name, function)`
 
 *Returns:* Boolean, whether the function was added successfully
