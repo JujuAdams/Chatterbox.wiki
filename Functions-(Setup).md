@@ -22,6 +22,8 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 |----------|--------|--------------------------------------------------------|
 |`filename`|string  |Name of the file to add as a [source file](Source-Files)|
 
+If you use this function to reload a file (i.e. using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
+
 &nbsp;
 
 &nbsp;
@@ -37,7 +39,7 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 Loads a buffer as a source file, emulating the [`chatterbox_load()`](Functions-(Setup)#chatterbox_loadfilename). The buffer should contain a single string that is formatted as either a .yarn file or a Yarn JSON. See the [Source Files](Source-Files) pages for more information.
 
-If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files)) will be invalidated and will need to be restarted.
+If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
 
 &nbsp;
 
