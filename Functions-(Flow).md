@@ -1,4 +1,4 @@
-### `chatterbox_goto(chatterbox, nodeTitle)`
+### `chatterbox_goto(chatterbox, nodeTitle, [filename])`
 
 *Returns:* N/A (`undefined`)
 
@@ -6,6 +6,7 @@
 |------------|--------------------------|----------------------------------------|
 |`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 |`nodeTitle` |string                    |Yarn node to jump to                    |
+|`[filename]`|string                    |[Source file](Source-Files) to target. If not specified, the current [source file](Source-Files) for the [chatterbox](Chatterboxes) will be used|
 
 This function jumps to a specific node in a [source file](Source-Files).
 
