@@ -8,7 +8,7 @@
 
 &nbsp;
 
-|[![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/aboutsupport.png)](About-&-Support)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/functions.png)](Function-Index)|
+|[![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/faq.png)](About-&-Support)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/code.png)](Function-Index)|
 |----------------------|----------------------|----------------------|
 |<p align="center">[About & Support](About-&-Support)</p>|<p align="center">[Features](Features)</p>|<p align="center">[Functions](Function-Index)</p>|
 |Who made Chatterbox and how to get help| Synopsis of Chatterbox's features | Every Chatterbox function and how to use them in common situations |
