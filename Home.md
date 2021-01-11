@@ -1,6 +1,6 @@
 <h1 align="center">The Chatterbox Wiki</h1>
 
-<p align="center">v0.5.4</p>
+<p align="center">v1.0.0</p>
 
 &nbsp;
 
