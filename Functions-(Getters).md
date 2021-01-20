@@ -43,3 +43,28 @@
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
 |`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_visited(nodeTitle, [filename])`
+
+*Returns:* Boolean, whether the given node has been visited
+
+|Name        |Datatype|Purpose                                                                                  |
+|------------|--------|-----------------------------------------------------------------------------------------|
+|`nodeTile`  |string  |Name of the node to check                                                                |
+|`[filename]`|string  |Name of the [source file](Source-Files) to check. Defaults to a blank string, no filename|
+
+&nbsp;
+
+&nbsp;
+
+### `chatterbox_get_current(chatterbox)`
+
+*Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
