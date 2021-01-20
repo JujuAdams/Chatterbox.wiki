@@ -1,7 +1,8 @@
 ### [Setup](Functions-(Setup))
 
 - [`__chatterbox_config()`](Functions-(Setup)#__chatterbox_config)
-- [`chatterbox_load(filename)`](Functions-(Setup)#chatterbox_loadfilename)
+- [`chatterbox_load_from_file(filename)`](Functions-(Setup)#chatterbox_load_from_filefilename)
+- [`chatterbox_load_from_string(filename, string)`](Functions-(Setup)#chatterbox_load_from_stringfilename-string)
 - [`chatterbox_load_from_buffer(filename, buffer)`](Functions-(Setup)#chatterbox_load_from_bufferfilename-buffer)
 - [`chatterbox_unload(filename)`](Functions-(Setup)#chatterbox_unloadfilename)
 - [`chatterbox_is_loaded(filename)`](Functions-(Setup)#chatterbox_is_loadedfilename)
@@ -21,6 +22,8 @@
 - [`chatterbox_get_content_count(chatterbox)`](Functions-(Getters)#chatterbox_get_content_count)
 - [`chatterbox_get_option(chatterbox, optionIndex)`](Functions-(Getters)#chatterbox_get_optionchatterbox-optionindex)
 - [`chatterbox_get_option_count(chatterbox)`](Functions-(Getters)#chatterbox_get_option_count)
+- [`chatterbox_visited(nodeTitle, [filename])`](Functions-(Getters)#chatterbox_visitednodeTitle-filename)
+- [`chatterbox_get_current(chatterbox)`](Functions-(Getters)#chatterbox_get_currentchatterbox)
 
 ### [Flow](Functions-(Flow))
 
