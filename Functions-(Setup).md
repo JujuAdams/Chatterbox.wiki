@@ -14,7 +14,7 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
-### `chatterbox_load(filename)`
+### `chatterbox_load_from_file(filename)`
 
 *Returns:* N/A (`undefined`)
 
