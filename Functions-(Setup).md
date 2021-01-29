@@ -14,13 +14,14 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
-### `chatterbox_load_from_file(filename)`
+### `chatterbox_load_from_file(filename, [aliasName])`
 
 *Returns:* N/A (`undefined`)
 
-|Name      |Datatype|Purpose                                                 |
-|----------|--------|--------------------------------------------------------|
-|`filename`|string  |Name of the file to add as a [source file](Source-Files)|
+|Name         |Datatype|Purpose                                                                                        |
+|-------------|--------|-----------------------------------------------------------------------------------------------|
+|`filename`   |string  |Name of the file to add as a [source file](Source-Files)                                       |
+|`[aliasName]`|string  |Optional name to use when referencing this file. If not specified, the filename is used instead|
 
 If you use this function to reload a file (i.e. using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
 
