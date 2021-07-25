@@ -19,12 +19,13 @@
 
 ### [Getters](Functions-(Getters))
 
-- [`chatterbox_get_content(chatterbox, contentIndex)`](Functions-(Getters)#chatterbox_get_contentchatterbox-contentindex)
-- [`chatterbox_get_content_count(chatterbox)`](Functions-(Getters)#chatterbox_get_content_count)
-- [`chatterbox_get_option(chatterbox, optionIndex)`](Functions-(Getters)#chatterbox_get_optionchatterbox-optionindex)
-- [`chatterbox_get_option_count(chatterbox)`](Functions-(Getters)#chatterbox_get_option_count)
-- [`chatterbox_visited(nodeTitle, [filename])`](Functions-(Getters)#chatterbox_visitednodeTitle-filename)
-- [`chatterbox_get_current(chatterbox)`](Functions-(Getters)#chatterbox_get_currentchatterbox)
+- [`ChatterboxGetVisited(nodeTitle, [filename])`](Functions-(Getters)#chatterboxgetvisitednodetitle-filename)
+- [`ChatterboxGetContent(chatterbox, contentIndex)`](Functions-(Getters)#chatterboxgetcontentchatterbox-contentindex)
+- [`ChatterboxGetContentMetadata(chatterbox)`](Functions-(Getters)#chatterboxgetcontentmetadatachatterbox-contentindex)
+- [`ChatterboxGetContentCount(chatterbox)`](Functions-(Getters)#chatterboxgetcontentcount)
+- [`ChatterboxGetOption(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionchatterbox-optionindex)
+- [`ChatterboxGetOptionCount(chatterbox)`](Functions-(Getters)#chatterboxgetoptioncount)
+- [`ChatterboxGetCurrent(chatterbox)`](Functions-(Getters)#chatterboxgetcurrentchatterbox)
 
 ### [Flow](Functions-(Flow))
 
