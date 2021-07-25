@@ -10,12 +10,6 @@ Yarn is node-based, with each node containing dialogue and options as you'd expe
 
 &nbsp;
 
-### Tiny API
-
-There's only [14 functions](https://github.com/JujuAdams/Chatterbox/wiki/Function-Index) in Chatterbox, and 2 of those are for advanced use anyway! It's really easy to get up and running with Chatterbox simply because of its slimline design. 
-
-&nbsp;
-
 ### Familiarity
 
 Yarn looks similar to [Twine](https://twinery.org/) in many ways, but avoids the trappings of that tool. There's no [debating what version to use](https://www.reddit.com/r/twinegames/comments/eic3na/which_version_should_i_start_with/) or what particular standard is best like with Twine - Yarn has a single standard. The [visual editor](https://yarnspinnertool.github.io/YarnEditor/) should feel comfortable for anyone who's worked in narrative design before.
