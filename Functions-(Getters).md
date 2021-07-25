@@ -1,54 +1,4 @@
-### `chatterbox_get_content(chatterbox, contentIndex)`
-
-*Returns:* String, content with the given index
-
-|Name          |Datatype                  |Purpose                                 |
-|--------------|--------------------------|----------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-|`contentIndex`|integer                   |Content item to return                  |
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_get_content_count(chatterbox)`
-
-*Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterboxes)
-
-|Name          |Datatype                  |Purpose                                 |
-|--------------|--------------------------|----------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_get_option(chatterbox, optionIndex)`
-
-*Returns:* String, option with the given index
-
-|Name         |Datatype                  |Purpose                                 |
-|-------------|--------------------------|----------------------------------------|
-|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-|`optionIndex`|integer                   |Option item to return                   |
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_get_option_count(chatterbox)`
-
-*Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterboxes)
-
-|Name          |Datatype                  |Purpose                                 |
-|--------------|--------------------------|----------------------------------------|
-|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_visited(nodeTitle, [filename])`
+### `ChatterboxGetVisited(nodeTitle, [filename])`
 
 *Returns:* Boolean, whether the given node has been visited
 
@@ -61,7 +11,120 @@
 
 &nbsp;
 
-### `chatterbox_get_current(chatterbox)`
+### `ChatterboxGetContent(chatterbox, contentIndex)`
+
+*Returns:* String, content with the given index
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`contentIndex`|integer                   |Content item to return                  |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetContentMetadata(chatterbox, contentIndex)`
+
+*Returns:* String, content with the given index
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`contentIndex`|integer                   |Content item to return                  |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetContentCount(chatterbox)`
+
+*Returns:* Integer, the total number of content strings in the given [chatterbox](Chatterboxes)
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetOption(chatterbox, optionIndex)`
+
+*Returns:* String, option with the given index
+
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`optionIndex`|integer                   |Option item to return                   |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetOptionMetadata(chatterbox, optionIndex)`
+
+*Returns:* String, option with the given index
+
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`optionIndex`|integer                   |Option item to return                   |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetOptionConditionBool(chatterbox, optionIndex)`
+
+*Returns:* String, option with the given index
+
+|Name         |Datatype                  |Purpose                                 |
+|-------------|--------------------------|----------------------------------------|
+|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+|`optionIndex`|integer                   |Option item to return                   |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetOptionCount(chatterbox)`
+
+*Returns:* Integer, the total number of option strings in the given [chatterbox](Chatterboxes)
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetCurrent(chatterbox)`
+
+*Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetCurrentMetadata(chatterbox)`
+
+*Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
+
+|Name          |Datatype                  |Purpose                                 |
+|--------------|--------------------------|----------------------------------------|
+|`chatterbox`  |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxGetCurrentSource(chatterbox)`
 
 *Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
 
