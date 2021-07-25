@@ -1,6 +1,6 @@
 ### [Setup](Functions-(Setup))
 
-- [`__ChatterboxConfig()`](__chatterboxconfig)
+- [`__ChatterboxConfig()`](Functions-(Setup)#__chatterboxconfig)
 - [`ChatterboxLoadFromFile(filename, [aliasName])`](Functions-(Setup)#chatterboxloadfromfilefilename-aliasname)
 - [`ChatterboxLoadFromString(filename, string)`](Functions-(Setup)#chatterboxloadfromstringfilename-string)
 - [`ChatterboxLoadFromBuffer(filename, buffer)`](Functions-(Setup)#chatterboxloadfrombufferfilename-buffer)
