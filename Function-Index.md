@@ -21,7 +21,7 @@
 
 - [`ChatterboxGetVisited(nodeTitle, [filename])`](Functions-(Getters)#chatterboxgetvisitednodetitle-filename)
 - [`ChatterboxGetContent(chatterbox, contentIndex)`](Functions-(Getters)#chatterboxgetcontentchatterbox-contentindex)
-- [`ChatterboxGetContentMetadata(chatterbox)`](Functions-(Getters)#chatterboxgetcontentmetadatachatterbox-contentindex)
+- [`ChatterboxGetContentMetadata(chatterbox, contentIndex)`](Functions-(Getters)#chatterboxgetcontentmetadatachatterbox-contentindex)
 - [`ChatterboxGetContentCount(chatterbox)`](Functions-(Getters)#chatterboxgetcontentcount)
 - [`ChatterboxGetOption(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionchatterbox-optionindex)
 - [`ChatterboxGetOptionCount(chatterbox)`](Functions-(Getters)#chatterboxgetoptioncount)
