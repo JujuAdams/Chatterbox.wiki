@@ -71,7 +71,7 @@ If you use this function to reload a file (i.e. load a buffer using the same fil
 |----------|--------|--------------------------|
 |`filename`|string  |Name of the file to unload|
 
-All in-progress [chatterboxes](Chatterboxes) that are using the given filename will be invalidated when this function is called.
+Frees memory associated with the source. All in-progress [chatterboxes](Chatterboxes) that are using the given filename will be invalidated when this function is called.
 
 &nbsp;
 
@@ -137,7 +137,7 @@ Custom functions can be added at any point but should be added before loading in
 |`oldString`|string  |String to search for in a [source file](Source-Files)  |
 |`newString`|string  |String that replaces all instances of the search string|
 
-Findreplace operations can be defined at any point but should be added before loading in any source files.
+Find-replace operations . These operations can be defined at any point but should be added before loading in any source files.
 
 &nbsp;
 
@@ -145,12 +145,12 @@ Findreplace operations can be defined at any point but should be added before lo
 
 ### `ChatterboxSourceNodeExists(sourceName, nodeTitle)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Boolean, if the given node exists in the given source
 
-|Name        |Datatype|Purpose                                                |
-|------------|--------|-------------------------------------------------------|
-|`sourceName`|string  |                                                       |
-|`nodeTitle` |string  |                                                       |
+|Name        |Datatype|Purpose                       |
+|------------|--------|------------------------------|
+|`sourceName`|string  |Name of the source to check in|
+|`nodeTitle` |string  |Name of the node to check for |
 
 &nbsp;
 
@@ -158,11 +158,11 @@ Findreplace operations can be defined at any point but should be added before lo
 
 ### `ChatterboxSourceNodeCount(sourceName)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Integer, the number of nodes in the source
 
-|Name        |Datatype|Purpose                                                |
-|------------|--------|-------------------------------------------------------|
-|`sourceName`|string  |                                                       |
+|Name        |Datatype|Purpose                     |
+|------------|--------|----------------------------|
+|`sourceName`|string  |Name of the source to target|
 
 &nbsp;
 
@@ -170,8 +170,8 @@ Findreplace operations can be defined at any point but should be added before lo
 
 ### `ChatterboxSourceGetTags(sourceName)`
 
-*Returns:* N/A (`undefined`)
+*Returns:* Array, the metadata tags associated with the source
 
-|Name        |Datatype|Purpose                                                |
-|------------|--------|-------------------------------------------------------|
-|`sourceName`|string  |                                                       |
+|Name        |Datatype|Purpose                     |
+|------------|--------|----------------------------|
+|`sourceName`|string  |Name of the source to target|
