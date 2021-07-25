@@ -6,6 +6,8 @@
 
 **Input** is implementation of the Yarn narrative design language for GameMaker Studio 2.3.2. This wiki will help you understand [Chatterbox's API](Function-Index) and allow you to get the most out of Yarn and Chatterbox itself.
 
+If you're looking for documentation for version 1, please head to the [old documentation](https://github.com/JujuAdams/ChatterboxOldDocs) repo.
+
 &nbsp;
 
 |[![About & Support](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/faq.png)](About-&-Support)|[![Features](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/features.png)](Features)|[![Functions](https://raw.githubusercontent.com/wiki/JujuAdams/scribble/images/code.png)](Function-Index)|
