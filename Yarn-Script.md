@@ -55,10 +55,10 @@ links:
     Bob: What would you like?
     -> A burger. <<if $money > 5>> 
         Bob: Nice. Enjoy!
-        [[AteABurger]]
+        <<jump AteABurger>>
     -> A soda. <<if $money > 2>>
         Bob: Yum!
-        [[DrankASoda]]
+        <<jump DrankASoda>>
     -> Nothing.
         Bob: Okay.
     Bob: Thanks for coming!
@@ -103,7 +103,7 @@ Chatterbox has the following native actions:
     <<wait>>
 
 Custom actions can be added to Chatterbox by using the [`chatterbox_add_function()`](Functions-(Setup)#chatterbox_add_functionname-function) script. Custom actions should be added before
-calling [`chatterbox_create()`](Functions-(Chatterboxes)#chatterbox_createfilename-singletontext).
+calling [`ChatterboxCreate()`](Functions-(Chatterboxes)#chatterboxcreatefilename-singletontext-localscope).
 
     GML:    ChatterboxLoad("example.json");
             ChatterboxAddFunction("playMusic", play_background_music);
