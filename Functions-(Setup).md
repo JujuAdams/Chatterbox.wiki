@@ -137,7 +137,7 @@ Custom functions can be added at any point but should be added before loading in
 |`oldString`|string  |String to search for in a [source file](Source-Files)  |
 |`newString`|string  |String that replaces all instances of the search string|
 
-Find-replace operations . These operations can be defined at any point but should be added before loading in any source files.
+Find-replace operations are applied to all source files on load. These operations can be defined at any point but should be added before loading in any source files.
 
 &nbsp;
 
