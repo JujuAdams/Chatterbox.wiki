@@ -82,7 +82,7 @@ Jump actions can be placed after options which allows for branching dialogue org
 Chatterbox adds the ability to target nodes in other files:
 
     -> A link to a node in another file.
-		<<jump TheOtherFile.json:DestinationNode>>
+        <<jump TheOtherFile.json:DestinationNode>>
 
 The name of the file (with that file's extension!) comes first, followed by a colon (`:`), followed by the name of the node.
 
