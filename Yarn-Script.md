@@ -33,9 +33,9 @@ Additionally, Yarn can check if a node has been visited by calling `visited("Nod
 
 &nbsp;
 
-### Option Syntax
-Shortcut options allow for small branches in Yarn scripts without requiring extra nodes. Shortcut option sets allow for an arbitrary
-number of sub-branches, but it's recommended that users stick to as few as possible for the sake of script readability.
+### Options
+
+Options allow for small branches in Yarn scripts without requiring extra nodes. Options can have any number of sub-branches, but it's recommended that branching is kept somewhat limited for the sake of script readability.
 
     Mae: What did you say to her?
     -> Nothing.
@@ -49,8 +49,8 @@ number of sub-branches, but it's recommended that users stick to as few as possi
             Mae: That's what I like to hear!
     Mae: Anyway, I'd better get going.
 
-Additionally, shortcut options can utilize conditional logic, commands and functions (detailed below), and can include standard node
-links. If a condition is attached to a shortcut option, the option will only appear to the reader if the condition passes:
+Additionally, shortcut options can utilize conditional logic, actions, and functions (detailed below), and can include standard node
+links:
 
     Bob: What would you like?
     -> A burger. <<if $money > 5>> 
@@ -66,44 +66,32 @@ links. If a condition is attached to a shortcut option, the option will only app
 &nbsp;
 
 ### Links Between Nodes
-Nodes link to other nodes through options. An option is composed of a label (optional) and a node name separated by a vertical
-bar (`|`), like so:
 
-    -> This is a link to a node.
-	    <<jump DestinationNode>>
+Moving between nodes can be done using a `<<jump>>` action (other action are available, see below):
 
-If a node link with no label is provided Yarn will automatically navigate to the linked node:
-
+    After this text is shown, we'll move to another node.
     <<jump DestinationNode>>
 
------
+Jump actions can be placed after options which allows for branching dialogue organised across multiple nodes.
+	
+    -> This is a link to a node.
+	    <<jump DestinationNode>>
+	-> This is a link to a different node.
+	    <<jump DifferentNode>>
 
 Chatterbox adds the ability to target nodes in other files:
 
-    [[A link to a node in another file.|TheOtherFile.json:DestinationNode]]
+    -> A link to a node in another file.
+		<<jump TheOtherFile.json:DestinationNode>>
 
 The name of the file (with that file's extension!) comes first, followed by a colon (`:`), followed by the name of the node.
-This syntax also works for redirects too:
-
-    [[TheOtherFile.json:DestinationNode]]
 
 **Please note** that referencing nodes in other [source files](Source-Files) is not officially supported by Yarn and this feature is an addition unique to Chatterbox.
 
 &nbsp;
 
-### Option Syntax
-Multiple labeled node links on consecutive lines will be parsed as a menu. Example:
-
-    -> Option 1
-        <<jump Node1>>
-    -> Option the Second
-        <<jump Node2>>
-    -> Third Option pointing to another file
-        <<jump TheOtherFile.json:DestinationNode>>
-
-&nbsp;
-
 ### Actions
+
 Chatterbox has the following native actions:
 
     <<if "expression">>
