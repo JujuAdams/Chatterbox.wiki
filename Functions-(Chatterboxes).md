@@ -1,11 +1,12 @@
-### `chatterbox_create([filename], [singletonText])`
+### `ChatterboxCreate([filename], [singletonText]), [localScope])`
 
 *Returns:* A new [chatterbox](Chatterboxes)
 
-|Name             |Datatype|Purpose                                                                                                                         |
-|-----------------|--------|--------------------------------------------------------------------------------------------------------------------------------|
-|`[filename]`     |string  |[Source file](Source-Files) to target. If not specified, the default [source file](Source-Files) will be used (the first [source file](Source-Files) that was [loaded](https://github.com/JujuAdams/Chatterbox/wiki/Functions-(Setup)#chatterbox_loadfilename) into Chatterbox)|
-|`[singletonText]`|boolean |Whether content is revealed one line at a time (see below). If not specified, [`CHATTERBOX_DEFAULT_SINGLETON`](Functions-(Setup)#__chatterbox_config) is used instead|
+|Name             |Datatype       |Purpose                                                                                                                         |
+|-----------------|---------------|--------------------------------------------------------------------------------------------------------------------------------|
+|`[filename]`     |string         |[Source file](Source-Files) to target. If not specified, the default [source file](Source-Files) will be used (the first [source file](Source-Files) that was [loaded](Functions-(Setup)#chatterbox_loadfilename) into Chatterbox)|
+|`[singletonText]`|boolean        |Whether content is revealed one line at a time (see below). If not specified, [`CHATTERBOX_DEFAULT_SINGLETON`](Functions-(Setup)#__chatterbox_config) is used instead|
+|`[localScope]`   |instance/struct|                                                                                                                                |
 
 If `singletonText` is set to `true` then dialogue will be outputted one line at a time. This is typical behaviour for RPGs like Pokémon or Final Fantasy where characters talk one at a time. Only one piece of dialogue will be shown at a time.
 
@@ -15,34 +16,10 @@ However, if `singletonText` is set to `false` then dialogue will be outputted mu
 
 &nbsp;
 
-### `is_chatterbox(value)`
+### `IsChatterbox(value)`
 
 *Returns:* Boolean, whether the given value is a [chatterbox](Chatterboxes)
 
 |Name   |Datatype|Purpose           |
 |-------|--------|------------------|
 |`value`|any     |The value to check|
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_is_waiting(chatterbox)`
-
-*Returns:* Boolean, whether the given [chatterbox](Chatterboxes) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
-
-|Name         |Datatype                  |Purpose                                 |
-|-------------|--------------------------|----------------------------------------|
-|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-
-&nbsp;
-
-&nbsp;
-
-### `chatterbox_is_stopped(chatterbox)`
-
-*Returns:* Boolean, whether a [chatterbox](Chatterboxes) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
-
-|Name         |Datatype                  |Purpose                                 |
-|-------------|--------------------------|----------------------------------------|
-|`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
