@@ -60,6 +60,7 @@ The returned string also contains data on what nodes have been visited.
 |`caseSensitive`|boolean |Whether the search operation should be case sensitive|
 
 Mode should be 0, 1, or 2:
+
 0. Substring must be present anywhere in the variable name
 1. Substring must prefix the variable name
 2. Substring must suffix the variable name
