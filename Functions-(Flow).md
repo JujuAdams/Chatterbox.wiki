@@ -1,4 +1,4 @@
-### `chatterbox_goto(chatterbox, nodeTitle, [filename])`
+### `ChatterboxJump(chatterbox, nodeTitle, [filename])`
 
 *Returns:* N/A (`undefined`)
 
@@ -14,7 +14,7 @@ This function jumps to a specific node in a [source file](Source-Files).
 
 &nbsp;
 
-### `chatterbox_select(chatterbox, optionIndex)`
+### `ChatterboxSelect(chatterbox, optionIndex)`
 
 *Returns:* N/A (`undefined`)
 
@@ -29,7 +29,7 @@ This function selects an option, either defined by a Yarn shortcut (`->`) or a Y
 
 &nbsp;
 
-### `chatterbox_continue(chatterbox)`
+### `ChatterboxContinue(chatterbox)`
 
 *Returns:* N/A (`undefined`)
 
@@ -43,7 +43,7 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_is_waiting(chatterbox)`
+### `ChatterboxIsWaiting(chatterbox)`
 
 *Returns:* Boolean, whether the given [chatterbox](Chatterboxes) is in a "waiting" state, either due to a Yarn `<<wait>>` command or singleton behaviour
 
@@ -55,7 +55,7 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_is_stopped(chatterbox)`
+### `ChatterboxIsStopped(chatterbox)`
 
 *Returns:* Boolean, whether a [chatterbox](Chatterboxes) has stopped, either due to a `<<stop>>` command or because it has run out of content to display
 
@@ -67,7 +67,7 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 
 &nbsp;
 
-### `chatterbox_fast_forward(chatterbox)`
+### `chatterboxFastForward(chatterbox)`
 
 *Returns:* N/A (`undefined`)
 
