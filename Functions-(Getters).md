@@ -26,7 +26,7 @@
 
 ### `ChatterboxGetContentMetadata(chatterbox, contentIndex)`
 
-*Returns:* String, content with the given index
+*Returns:* Array, the metadata tags associated with the content
 
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
@@ -64,7 +64,7 @@
 
 ### `ChatterboxGetOptionMetadata(chatterbox, optionIndex)`
 
-*Returns:* String, option with the given index
+*Returns:* String, the metadata tags associated with the option
 
 |Name         |Datatype                  |Purpose                                 |
 |-------------|--------------------------|----------------------------------------|
@@ -77,12 +77,14 @@
 
 ### `ChatterboxGetOptionConditionBool(chatterbox, optionIndex)`
 
-*Returns:* String, option with the given index
+*Returns:* Boolean, whether the option's if-statement passed
 
 |Name         |Datatype                  |Purpose                                 |
 |-------------|--------------------------|----------------------------------------|
 |`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 |`optionIndex`|integer                   |Option item to return                   |
+
+If the option had no if-statement associated with it then this function will always return `true`.
 
 &nbsp;
 
@@ -114,7 +116,7 @@
 
 ### `ChatterboxGetCurrentMetadata(chatterbox)`
 
-*Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
+*Returns:* Array, the metadata associated with the node
 
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
@@ -126,7 +128,7 @@
 
 ### `ChatterboxGetCurrentSource(chatterbox)`
 
-*Returns:* String, the name of the node that the given [chatterbox](Chatterboxes) is currently on
+*Returns:* String, the name of the source that the given [chatterbox](Chatterboxes) is currently on
 
 |Name          |Datatype                  |Purpose                                 |
 |--------------|--------------------------|----------------------------------------|
