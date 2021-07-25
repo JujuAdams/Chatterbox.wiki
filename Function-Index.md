@@ -36,8 +36,8 @@
 - [`ChatterboxJump(chatterbox, nodeTitle, [filename])`](Functions-(Flow)#chatterboxjumpchatterbox-nodetitle-filename)
 - [`ChatterboxSelect(chatterbox, optionIndex)`](Functions-(Flow)#chatterboxselectchatterbox-optionindex)
 - [`ChatterboxContinue(chatterbox)`](Functions-(Flow)#chatterboxcontinuechatterbox)
-- [`ChatterboxIsWaiting(chatterbox)`](Functions-(Chatterboxes)#chatterboxiswaitingchatterbox)
-- [`ChatterboxIsStopped(chatterbox)`](Functions-(Chatterboxes)#chatterboxisstoppedchatterbox)
+- [`ChatterboxIsWaiting(chatterbox)`](Functions-(Flow)#chatterboxiswaitingchatterbox)
+- [`ChatterboxIsStopped(chatterbox)`](Functions-(Flow)#chatterboxisstoppedchatterbox)
 - [`ChatterboxFastForward(chatterbox)`](Functions-(Flow)#chatterboxfastforwardchatterbox)
 
 ### [Variables](Functions-(Variables))
