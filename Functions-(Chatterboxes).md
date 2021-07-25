@@ -2,11 +2,11 @@
 
 *Returns:* A new [chatterbox](Chatterboxes)
 
-|Name             |Datatype       |Purpose                                                                                                                         |
-|-----------------|---------------|--------------------------------------------------------------------------------------------------------------------------------|
+|Name             |Datatype       |Purpose                                                                                                                                                                                                                           |
+|-----------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |`[filename]`     |string         |[Source file](Source-Files) to target. If not specified, the default [source file](Source-Files) will be used (the first [source file](Source-Files) that was [loaded](Functions-(Setup)#chatterbox_loadfilename) into Chatterbox)|
-|`[singletonText]`|boolean        |Whether content is revealed one line at a time (see below). If not specified, [`CHATTERBOX_DEFAULT_SINGLETON`](Functions-(Setup)#__chatterbox_config) is used instead|
-|`[localScope]`   |instance/struct|                                                                                                                                |
+|`[singletonText]`|boolean        |Whether content is revealed one line at a time (see below). If not specified, [`CHATTERBOX_DEFAULT_SINGLETON`](Functions-(Setup)#__chatterbox_config) is used instead                                                             |
+|`[localScope]`   |instance/struct|Scope to execute Yarn function calls in                                                                                                                                                                                           |
 
 If `singletonText` is set to `true` then dialogue will be outputted one line at a time. This is typical behaviour for RPGs like Pokémon or Final Fantasy where characters talk one at a time. Only one piece of dialogue will be shown at a time.
 
