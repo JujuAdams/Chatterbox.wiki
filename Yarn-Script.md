@@ -221,11 +221,9 @@ Here's a list of supported operators (in no particular order) that are supported
 |            |`/=`  | Divide, then assign                                              |
 |*Comparison*|      |                                                                  |
 |`and`       |`&&`  | Logical AND                                                      |
-|            |`&`   | Logical AND. Included for compatibility with other Yarn documents|
 |`le`        |`<`   | Less than                                                        |
 |`gt`        |`>`   | Greater than                                                     |
 |`or`        |`\|\|`| Logical OR                                                       |
-|            |`\|`  | Logical OR. Included for compatibility with other Yarn documents |
 |`leq`       |`<=`  | Less-than-or-equal-to                                            |
 |`geq`       |`>=`  | Greater-than-or-equal-to                                         |
 |`eq`        |`==`  | Equal to                                                         |
