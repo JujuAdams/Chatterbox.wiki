@@ -24,6 +24,8 @@
 - [`ChatterboxGetContentMetadata(chatterbox, contentIndex)`](Functions-(Getters)#chatterboxgetcontentmetadatachatterbox-contentindex)
 - [`ChatterboxGetContentCount(chatterbox)`](Functions-(Getters)#chatterboxgetcontentcount)
 - [`ChatterboxGetOption(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionchatterbox-optionindex)
+- [`ChatterboxGetOptionMetadata(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionmetadatachatterbox-optionindex)
+- [`ChatterboxGetOptionConditionBool(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionconditionboolchatterbox-optionindex)
 - [`ChatterboxGetOptionCount(chatterbox)`](Functions-(Getters)#chatterboxgetoptioncount)
 - [`ChatterboxGetCurrent(chatterbox)`](Functions-(Getters)#chatterboxgetcurrentchatterbox)
 
