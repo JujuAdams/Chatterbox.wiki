@@ -5,7 +5,7 @@
 |Name        |Datatype                  |Purpose                                 |
 |------------|--------------------------|----------------------------------------|
 |`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
-|`nodeTitle` |string                    |Yarn node to jump to                    |
+|`nodeTitle` |string                    |Name of the node to jump to             |
 |`[filename]`|string                    |[Source file](Source-Files) to target. If not specified, the current [source file](Source-Files) for the [chatterbox](Chatterboxes) will be used|
 
 This function jumps to a specific node in a [source file](Source-Files).
@@ -21,9 +21,9 @@ This function jumps to a specific node in a [source file](Source-Files).
 |Name         |Datatype                  |Purpose                                                                                      |
 |-------------|--------------------------|---------------------------------------------------------------------------------------------|
 |`chatterbox` |[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target                                                     |
-|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](https://github.com/JujuAdams/Chatterbox/wiki/Functions-(Getters)#chatterbox_get_optionchatterbox-optionindex)|
+|`optionIndex`|integer                   |Option to select, as detailed by [`chatterbox_get_option()`](Functions-(Getters)#chatterboxgetoptionchatterbox-optionindex)|
 
-This function selects an option, either defined by a Yarn shortcut (`->`) or a Yarn option (`[[text|node]]`).
+This function selects an option as defined by a Yarn shortcut (`->`).
 
 &nbsp;
 
@@ -75,4 +75,4 @@ Advances dialogue in a chatterbox that's "waiting", either due to a Yarn `<<wait
 |------------|--------------------------|----------------------------------------|
 |`chatterbox`|[chatterbox](Chatterboxes)|The [chatterbox](Chatterboxes) to target|
 
-Essentially a super-charged version of [`chatterbox_continue()`](https://github.com/JujuAdams/Chatterbox/wiki/Functions-(Flow)#chatterbox_continuechatterbox). Advances dialogue in a chatterbox all the way until the next occasion where the player is prompted to make a decision i.e. where options are being displayed and [`chatterbox_select()`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex) would be used.
+Essentially a super-charged version of [`ChatterboxContinue()`](Functions-(Flow)#chatterboxcontinuechatterbox). Advances dialogue in a chatterbox all the way until the next occasion where the player is prompted to make a decision i.e. where options are being displayed and [`ChatterboxSelect()`](Functions-(Flow)#chatterboxselectchatterbox-optionindex) would be used.
