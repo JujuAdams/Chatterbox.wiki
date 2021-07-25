@@ -1,4 +1,4 @@
-### `__chatterbox_config()`
+### `__ChatterboxConfig()`
 
 *Returns:* N/A (`undefined`)
 
@@ -6,7 +6,7 @@
 |----|--------|-------|
 |None|        |       |
 
-This script holds a number of macros that customise the behaviour of Chatterbox. `__chatterbox_config()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Chatterbox to work.
+This script holds a number of macros that customise the behaviour of Chatterbox. `__ChatterboxConfig()` never needs to be directly called in code, but the script and the macros it contains must be present in a project for Chatterbox to work.
 
 **You should edit this script to customise Chatterbox for your own purposes.**
 
@@ -14,7 +14,7 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 
 &nbsp;
 
-### `chatterbox_load_from_file(filename, [aliasName])`
+### `ChatterboxLoadFromFile(filename, [aliasName])`
 
 *Returns:* N/A (`undefined`)
 
@@ -23,13 +23,13 @@ This script holds a number of macros that customise the behaviour of Chatterbox.
 |`filename`   |string  |Name of the file to add as a [source file](Source-Files)                                       |
 |`[aliasName]`|string  |Optional name to use when referencing this file. If not specified, the filename is used instead|
 
-If you use this function to reload a file (i.e. using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
+If you use this function to reload a file (i.e. using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
 
 &nbsp;
 
 &nbsp;
 
-### `chatterbox_load_from_string(filename, string)`
+### `ChatterboxLoadFromString(filename, string)`
 
 *Returns:* N/A (`undefined`)
 
@@ -38,15 +38,15 @@ If you use this function to reload a file (i.e. using the same filename as an ex
 |`filename`|string  |Name to use to reference the buffer             |
 |`string`  |string  |String to parse as a [source file](Source-Files)|
 
-Loads a string as a source file, emulating the [`chatterbox_load_from_file()`](Functions-(Setup)#chatterbox_load_from_filefilename). The string should be formatted as either a .yarn file or a Yarn JSON. See the [Source Files](Source-Files) pages for more information.
+Loads a string as a source file, emulating the [`ChatterboxLoadFromFile()`](Functions-(Setup)#chatterboxloadfromfilefilename-aliasname). The string should be formatted as a `.yarn` file. See the [Source Files](Source-Files) pages for more information.
 
-If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
-
-&nbsp;
+If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
 
 &nbsp;
 
-### `chatterbox_load_from_buffer(filename, buffer)`
+&nbsp;
+
+### `ChatterboxLoadFromBuffer(filename, buffer)`
 
 *Returns:* N/A (`undefined`)
 
@@ -55,15 +55,15 @@ If you use this function to reload a file (i.e. load a buffer using the same fil
 |`filename`|string  |Name to use to reference the buffer|
 |`buffer`  |[buffer](https://docs2.yoyogames.com/source/_build/1_overview/3_additional_information/using_buffers.html)|Buffer to use as a [source file](Source-Files)|
 
-Loads a buffer as a source file, emulating the [`chatterbox_load_from_file()`](Functions-(Setup)#chatterbox_load_from_filefilename). The buffer should contain a single string that is formatted as either a .yarn file or a Yarn JSON. See the [Source Files](Source-Files) pages for more information.
+Loads a buffer as a source file, emulating the [`ChatterboxLoadFromFile()`](Functions-(Setup)#chatterboxloadfromfilefilename-buffer). The buffer should contain a single string that is formatted as a .yarn file. See the [Source Files](Source-Files) pages for more information.
 
-If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
-
-&nbsp;
+If you use this function to reload a file (i.e. load a buffer using the same filename as an existing [source file](Source-Files)) then all in-progress [chatterboxes](Chatterboxes) that were using the previous [source file](Source-Files) will be invalidated and will need to be restarted.
 
 &nbsp;
 
-### `chatterbox_unload(filename)`
+&nbsp;
+
+### `ChatterboxUnload(filename)`
 
 *Returns:* N/A (`undefined`)
 
@@ -71,13 +71,13 @@ If you use this function to reload a file (i.e. load a buffer using the same fil
 |----------|--------|--------------------------|
 |`filename`|string  |Name of the file to unload|
 
-All in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chatterboxes) that are using the given filename will be invalidated when this function is called.
+All in-progress [chatterboxes](Chatterboxes) that are using the given filename will be invalidated when this function is called.
 
 &nbsp;
 
 &nbsp;
 
-### `chatterbox_is_loaded(filename)`
+### `ChatterboxIsLoaded(filename)`
 
 *Returns:* Boolean, if the given file has been loaded as a [source file](Source-Files)
 
@@ -89,7 +89,7 @@ All in-progress [chatterboxes](https://github.com/JujuAdams/Chatterbox/wiki/Chat
 
 &nbsp;
 
-### `chatterbox_add_function(name, function)`
+### `ChatterboxAddFunction(name, function)`
 
 *Returns:* Boolean, whether the function was added successfully
 
@@ -104,8 +104,8 @@ Custom functions can return values, but they should be **numbers** or **strings*
 
 GML:
 ```
-chatterbox_load("example.json");
-chatterbox_add_function("AmIDead", am_i_dead);
+ChatterboxLoad("example.json");
+ChatterboxAddFunction("AmIDead", am_i_dead);
 ```
 
 Yarn:
@@ -128,7 +128,7 @@ Custom functions can be added at any point but should be added before loading in
 
 &nbsp;
 
-### `chatterbox_add_findreplace(oldString, newString)`
+### `ChatterboxAddFindReplace(oldString, newString)`
 
 *Returns:* N/A (`undefined`)
 
@@ -138,3 +138,40 @@ Custom functions can be added at any point but should be added before loading in
 |`newString`|string  |String that replaces all instances of the search string|
 
 Findreplace operations can be defined at any point but should be added before loading in any source files.
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxSourceNodeExists(sourceName, nodeTitle)`
+
+*Returns:* N/A (`undefined`)
+
+|Name        |Datatype|Purpose                                                |
+|------------|--------|-------------------------------------------------------|
+|`sourceName`|string  |                                                       |
+|`nodeTitle` |string  |                                                       |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxSourceNodeCount(sourceName)`
+
+*Returns:* N/A (`undefined`)
+
+|Name        |Datatype|Purpose                                                |
+|------------|--------|-------------------------------------------------------|
+|`sourceName`|string  |                                                       |
+
+&nbsp;
+
+&nbsp;
+
+### `ChatterboxSourceGetTags(sourceName)`
+
+*Returns:* N/A (`undefined`)
+
+|Name        |Datatype|Purpose                                                |
+|------------|--------|-------------------------------------------------------|
+|`sourceName`|string  |                                                       |
