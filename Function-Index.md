@@ -42,8 +42,8 @@
 
 ### [Variables](Functions-(Variables))
 
-- [`ChatterboxVariableGet(name)`](Functions-(Flow)#chatterboxvariableget-name)
-- [`ChatterboxVariableSet(name, value)`](Functions-(Flow)#chatterboxvariableget-name-value)
-- [`ChatterboxVariablesExport()`](Functions-(Flow)#chatterboxvariablesexport)
-- [`ChatterboxVariablesImport(string)`](Functions-(Chatterboxes)#chatterboxvariablesimportstring)
-- [`ChatterboxVariableFind(substring, mode, caseSensitive)`](Functions-(Chatterboxes)#chatterboxvariablefindsubstring-mode-casesensitive)
+- [`ChatterboxVariableGet(name)`](Functions-(Variables)#chatterboxvariableget-name)
+- [`ChatterboxVariableSet(name, value)`](Functions-(Variables)#chatterboxvariableget-name-value)
+- [`ChatterboxVariablesExport()`](Functions-(Variables)#chatterboxvariablesexport)
+- [`ChatterboxVariablesImport(string)`](Functions-(Variables)#chatterboxvariablesimportstring)
+- [`ChatterboxVariableFind(substring, mode, caseSensitive)`](Functions-(Variables)#chatterboxvariablefindsubstring-mode-casesensitive)
