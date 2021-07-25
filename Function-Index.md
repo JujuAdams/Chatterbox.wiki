@@ -33,9 +33,17 @@
 
 ### [Flow](Functions-(Flow))
 
-- [`chatterbox_goto(chatterbox, nodeTitle, [filename])`](Functions-(Flow)#chatterbox_gotochatterbox-nodetitle-filename)
-- [`chatterbox_select(chatterbox, optionIndex)`](Functions-(Flow)#chatterbox_selectchatterbox-optionindex)
-- [`chatterbox_continue(chatterbox)`](Functions-(Flow)#chatterbox_continuechatterbox)
-- [`chatterbox_is_waiting(chatterbox)`](Functions-(Chatterboxes)#chatterbox_is_waitingchatterbox)
-- [`chatterbox_is_stopped(chatterbox)`](Functions-(Chatterboxes)#chatterbox_is_stoppedchatterbox)
-- [`chatterbox_fast_forward(chatterbox)`](Functions-(Flow)#chatterbox_fast_forwardchatterbox)
+- [`ChatterboxJump(chatterbox, nodeTitle, [filename])`](Functions-(Flow)#chatterboxjumpchatterbox-nodetitle-filename)
+- [`ChatterboxSelect(chatterbox, optionIndex)`](Functions-(Flow)#chatterboxselectchatterbox-optionindex)
+- [`ChatterboxContinue(chatterbox)`](Functions-(Flow)#chatterboxcontinuechatterbox)
+- [`ChatterboxIsWaiting(chatterbox)`](Functions-(Chatterboxes)#chatterboxiswaitingchatterbox)
+- [`ChatterboxIsStopped(chatterbox)`](Functions-(Chatterboxes)#chatterboxisstoppedchatterbox)
+- [`ChatterboxFastForward(chatterbox)`](Functions-(Flow)#chatterboxfastforwardchatterbox)
+
+### [Variables](Functions-(Variables))
+
+- [`ChatterboxVariableGet(name)`](Functions-(Flow)#chatterboxvariableget-name)
+- [`ChatterboxVariableSet(name, value)`](Functions-(Flow)#chatterboxvariableget-name-value)
+- [`ChatterboxVariablesExport()`](Functions-(Flow)#chatterboxvariablesexport)
+- [`ChatterboxVariablesImport(string)`](Functions-(Chatterboxes)#chatterboxvariablesimportstring)
+- [`ChatterboxVariableFind(substring, mode, caseSensitive)`](Functions-(Chatterboxes)#chatterboxvariablefindsubstring-mode-casesensitive)
