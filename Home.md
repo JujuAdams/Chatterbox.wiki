@@ -1,10 +1,10 @@
 <h1 align="center">The Chatterbox Wiki</h1>
 
-<p align="center">v1.1.2</p>
+<p align="center">v2.1.0</p>
 
 &nbsp;
 
-**Input** is implementation of the Yarn narrative design language for GameMaker Studio 2.3.0. This wiki will help you understand [Chatterbox's API](Function-Index) and allow you to get the most out of Yarn and Chatterbox itself.
+**Input** is implementation of the Yarn narrative design language for GameMaker Studio 2.3.2. This wiki will help you understand [Chatterbox's API](Function-Index) and allow you to get the most out of Yarn and Chatterbox itself.
 
 &nbsp;
 
