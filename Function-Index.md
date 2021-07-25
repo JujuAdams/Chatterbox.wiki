@@ -28,6 +28,8 @@
 - [`ChatterboxGetOptionConditionBool(chatterbox, optionIndex)`](Functions-(Getters)#chatterboxgetoptionconditionboolchatterbox-optionindex)
 - [`ChatterboxGetOptionCount(chatterbox)`](Functions-(Getters)#chatterboxgetoptioncount)
 - [`ChatterboxGetCurrent(chatterbox)`](Functions-(Getters)#chatterboxgetcurrentchatterbox)
+- [`ChatterboxGetCurrentMetadata(chatterbox)`](Functions-(Getters)#chatterboxgetcurrentmetadatachatterbox)
+- [`ChatterboxGetCurrentSource(chatterbox)`](Functions-(Getters)#chatterboxgetcurrentsourcechatterbox)
 
 ### [Flow](Functions-(Flow))
 
