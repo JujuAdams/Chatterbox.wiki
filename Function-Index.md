@@ -42,8 +42,8 @@
 
 ### [Variables](Functions-(Variables))
 
-- [`ChatterboxVariableGet(name)`](Functions-(Variables)#chatterboxvariableget-name)
-- [`ChatterboxVariableSet(name, value)`](Functions-(Variables)#chatterboxvariableget-name-value)
+- [`ChatterboxVariableGet(name)`](Functions-(Variables)#chatterboxvariablegetname)
+- [`ChatterboxVariableSet(name, value)`](Functions-(Variables)#chatterboxvariablesetname-value)
 - [`ChatterboxVariablesExport()`](Functions-(Variables)#chatterboxvariablesexport)
 - [`ChatterboxVariablesImport(string)`](Functions-(Variables)#chatterboxvariablesimportstring)
 - [`ChatterboxVariableFind(substring, mode, caseSensitive)`](Functions-(Variables)#chatterboxvariablefindsubstring-mode-casesensitive)
