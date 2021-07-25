@@ -13,7 +13,7 @@ To initialise a chatterbox, call [`ChatterboxJump()`](Functions-(Flow)#chatterbo
 Chatterbox provides three functions to find out what state a chatterbox is in, and they correspond to the list above:
 1. If [`ChatterboxIsWaiting()`](Functions-(Flow)#chatterboxiswaitingchatterbox) is `true` then the chatterbox is waiting
 2. If [`ChatterboxIsStopped()`](Functions-(Flow)#chatterboxisstoppedchatterbox) is `true` then the chatterbox has stopped
-3. If [`ChatterboxGetOptionCount()`](Functions-(Getters)#chatterboxgetoptioncountchatterbox) is greater than 0 then the chatterbox has at least one [option](Yarn-Script#option-syntax) (or [shortcut](Yarn-Script#menu-syntax)) that must be chosen to proceed
+3. If [`ChatterboxGetOptionCount()`](Functions-(Getters)#chatterboxgetoptioncountchatterbox) is greater than 0 then the chatterbox has at least one [option](Yarn-Script#option-syntax) that must be chosen to proceed
 
 To advance the text and update a chatterbox's content and options, there are two functions available: [`ChatterboxContinue()`](Functions-(Flow)#chatterboxcontinuechatterbox) should be called when a chatterbox is waiting ([`ChatterboxIsWaiting()`](Functions-(Flow)#chatterboxiswaitingchatterbox) is `true`). To select an option, [`ChatterboxSelect()`](Functions-(Flow)#chatterboxselectchatterbox-optionindex) should be used. If a chatterbox has stopped then this indicates you should no longer show dialogue at all and gameplay should proceed.
 
