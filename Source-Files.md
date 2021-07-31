@@ -1,5 +1,0 @@
-Chatterbox uses [Yarn script](Yarn-script) to define and describe how your story should progress, and Chatterbox uses YarnScript version 2. Yarn script can be written by hand, but the best way to start with Yarn is to use an editor. The best editor to use with YarnScript v2 is [Crocket](https://github.com/FaultyFunctions/Crochet), available on [Windows and MacOS](https://github.com/FaultyFunctions/Crochet/releases), or as a [web-based editor](https://faultyfunctions.github.io/Crochet/).
-
-Crochet exports `.yarn` files which contain the structure of your writing. Source files should be included with your project as [Included Files](https://docs2.yoyogames.com/source/_build/2_interface/1_editors/included_files.html). These files can then be loaded using [`ChatterboxLoadFromFile()`](Functions-(Setup)#chatterboxloadfromfilefilename) and, once loaded, those files can then be referenced by other Chatterbox functions.
-
-Chatterbox has some extended functionality regarding stories spread across multiple files - please see the [Yarn script](Yarn-Script#links-between-nodes) page for more information.
